@@ -1,4 +1,5 @@
-Reference: [cvs2git](http://www.mcs.anl.gov/~jacob/cvs2svn/cvs2git.html)
+Reference: [cvs2git](http://cvs2svn.tigris.org/cvs2git.html) [cvs2git](http://www.mcs.anl.gov/~jacob/cvs2svn/cvs2git.html)
+
 
 *Confirm instructions from website above* 
 
