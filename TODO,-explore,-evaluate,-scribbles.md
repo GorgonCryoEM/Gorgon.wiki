@@ -2,6 +2,11 @@
 1. https://help.github.com/articles/ignoring-files/
 1. https://github.com/blog/967-github-secrets
 1. https://help.github.com/articles/github-flavored-markdown/
+1. https://help.github.com/articles/writing-on-github/
+1. https://guides.github.com/features/mastering-markdown/
+1. https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments
+1. https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1: 
+
 
 # Discussion & evaluation
 1. Repo related (labels, milestones, Git flow, design, wiki) issues, maybe, should be listed here and not as issues???
