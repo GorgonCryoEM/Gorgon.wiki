@@ -4,7 +4,7 @@
 1. https://help.github.com/articles/github-flavored-markdown/
 1. https://help.github.com/articles/writing-on-github/
 1. https://guides.github.com/features/mastering-markdown/
-1. https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments
+1. https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments :+1:
 1. https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1: 
 
 
