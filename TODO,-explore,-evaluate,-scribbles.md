@@ -8,7 +8,7 @@
 1. https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1:
 1. http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This maybe a good start** :+1: 
   * https://github.com/github/hub#commands
-1. https://guides.github.com/features/issues/ Good one!
+1. https://guides.github.com/features/issues/ Good one! :wow:
 
 
 # Discussion & evaluation
