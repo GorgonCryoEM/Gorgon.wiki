@@ -14,7 +14,7 @@
 ## Subtree
 :warning: WIP, need to organize
 
-* [ ] [--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234)
+* [ ] [--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234) or [the one under git](/git/git/blob/e0a1f0931312f3eab8134ada4487216eafd8fd30/contrib/subtree/git-subtree.txt#L222)
 * [ ] https://medium.com/@porteneuve/mastering-git-subtrees-943d29a798ec, this could be the ***One***, :heart_eyes: 
 
   **Other articles by the same author** 
