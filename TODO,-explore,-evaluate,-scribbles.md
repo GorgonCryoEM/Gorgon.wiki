@@ -10,6 +10,11 @@
   * https://github.com/github/hub#commands
 1. https://guides.github.com/features/issues/ Good one! :wow:
 
+# Git
+## Subtree
+:warning: WIP, need to organize
+
+[--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234)
 
 # Discussion & evaluation
 1. Repo related (labels, milestones, Git flow, design, wiki) issues, maybe, should be listed here and not as issues??? Or not, see [this](https://guides.github.com/features/issues/).
