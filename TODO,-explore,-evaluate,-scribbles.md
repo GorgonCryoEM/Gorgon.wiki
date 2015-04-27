@@ -14,9 +14,15 @@
 ## Subtree
 :warning: WIP, need to organize
 
-[--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234)
+* [ ] [--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234)
+* [ ] https://medium.com/@porteneuve/mastering-git-subtrees-943d29a798ec, this could be the ***One***, :heart_eyes: 
 
-https://medium.com/@porteneuve/mastering-git-subtrees-943d29a798ec, this could be the _One_, :heart_eyes: 
+  **Other articles by the same author** 
+  * [ ] [Getting solid at Git merge vs. rebase (a must-read!)](https://medium.com/@porteneuve/how-to-make-git-preserve-specific-files-while-merging-18c92343826b)
+  * [ ] [Fix conflicts only once with git rerere (why do it twice?)](https://medium.com/@porteneuve/fix-conflicts-only-once-with-git-rerere-7d116b2cec67)
+  * [ ] [How to make Git preserve specific files while merging (sweet trick!)](https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa)
+* [ ] https://medium.com/@v/git-subtrees-a-tutorial-6ff568381844
+
 
 # Discussion & evaluation
 1. Repo related (labels, milestones, Git flow, design, wiki) issues, maybe, should be listed here and not as issues??? Or not, see [this](https://guides.github.com/features/issues/).
