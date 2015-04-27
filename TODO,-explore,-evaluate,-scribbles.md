@@ -22,6 +22,8 @@
   * [ ] [Fix conflicts only once with git rerere (why do it twice?)](https://medium.com/@porteneuve/fix-conflicts-only-once-with-git-rerere-7d116b2cec67)
   * [ ] [How to make Git preserve specific files while merging (sweet trick!)](https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa)
 * [ ] https://medium.com/@v/git-subtrees-a-tutorial-6ff568381844
+* [ ] https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ , good ref for `split`
+* [ ] https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/ , list of refs
 
 
 # Discussion & evaluation
