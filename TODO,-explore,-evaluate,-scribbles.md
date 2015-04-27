@@ -24,7 +24,3 @@
 * [ ] https://medium.com/@v/git-subtrees-a-tutorial-6ff568381844
 * [ ] https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ , good ref for `split`
 * [ ] https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/ , list of refs
-
-
-# Discussion & evaluation
-1. Repo related (labels, milestones, Git flow, design, wiki) issues, maybe, should be listed here and not as issues??? Or not, see [this](https://guides.github.com/features/issues/).
