@@ -16,5 +16,7 @@
 
 [--rejoin](/apenwarr/git-subtree/blob/master/git-subtree.txt#L234)
 
+https://medium.com/@porteneuve/mastering-git-subtrees-943d29a798ec, this could be the _One_, :heart_eyes: 
+
 # Discussion & evaluation
 1. Repo related (labels, milestones, Git flow, design, wiki) issues, maybe, should be listed here and not as issues??? Or not, see [this](https://guides.github.com/features/issues/).
