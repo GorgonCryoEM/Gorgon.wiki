@@ -3,7 +3,8 @@ Reference: [cvs2git](http://cvs2svn.tigris.org/cvs2git.html) [cvs2git](http://ww
 
 *Confirm instructions from website above* 
 
-1. Copy CVS directory from server
+1. Copy CVS directory from server 
+
  ```bash
     mkdir -p cvs_repo/graphics/ssa1/ 
     cd cvs_repo/ 
@@ -13,14 +14,18 @@ Reference: [cvs2git](http://cvs2svn.tigris.org/cvs2git.html) [cvs2git](http://ww
  ```
 1. run script: [run.sh (wiki version)](/gorgonCryoEM/gorgon.git/wiki/run.sh)
 1. follow instructions for ```git fast-import```, see [here](http://cvs2svn.tigris.org/cvs2git.html)
+
  ```bash
 	mkdir Gorgon.git
 	cd Gorgon.git
 	git init --bare
 	cat ../cvs2svn-tmp/git-blob.dat ../cvs2svn-tmp/git-dump.dat | git fast-import
  ```
-1. Check history ```gitk --all &```
+1. Check history
+
+ ```gitk --all &```
 1. Clone, so repo can be uploaded to new git server
+
  ```
 	cd topdir
 	mkdir git_working_dir
@@ -28,9 +33,15 @@ Reference: [cvs2git](http://cvs2svn.tigris.org/cvs2git.html) [cvs2git](http://ww
 	git clone ../Gorgon.git .
  ```
 1. Copy branches
+
  ``` for remote in `git branch -r`; do git branch --track ${remote#*/} $remote; done ```
-1. Pull all branches ```git pull --all```
+1. Pull all branches
+
+ ```git pull --all```
 1. make new repository online ```git@bitbucket.org:gorgonCryoEM/gorgon.git```
-1. ```git remote add origin git@bitbucket.org:gorgonCryoEM/gorgon.git```
-1. ```git push -u origin --all # pushes up the repo and its refs for the first time```
-1. ```git push -u origin --tags # pushes up any tags```
+
+ ```
+  git remote add origin git@bitbucket.org:gorgonCryoEM/gorgon.git
+  git push -u origin --all # pushes up the repo and its refs for the first time
+  git push -u origin --tags # pushes up any tags
+ ```
