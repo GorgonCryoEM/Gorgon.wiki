@@ -24,3 +24,8 @@
 * [ ] https://medium.com/@v/git-subtrees-a-tutorial-6ff568381844
 * [ ] https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ , good ref for `split`
 * [ ] https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/ , list of refs
+
+# CMake
+* [ ] http://mirkokiefer.com/blog/2013/03/cmake-by-example/
+* [ ] http://www.cs.swarthmore.edu/~adanner/tips/cmake.php
+* [ ] https://www.google.com/search?q=cmake+tutorial+tips+guides&biw=1276&bih=676&cad=cbv&sei=vM1DVbWHNoHnsQWckICADQ#q=cmake+tutorials
