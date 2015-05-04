@@ -29,7 +29,7 @@
 
 * [ ] [Really Cool CMake Features](http://www.cmake.org/Wiki/Really_Cool_CMake_Features)
 
-## Evaluation list
+## Non-CMake-Wiki
 * [ ] http://mirkokiefer.com/blog/2013/03/cmake-by-example/
 * [ ] http://www.cs.swarthmore.edu/~adanner/tips/cmake.php
 * [ ] https://www.google.com/search?q=cmake+tutorial+tips+guides&biw=1276&bih=676&cad=cbv&sei=vM1DVbWHNoHnsQWckICADQ#q=cmake+tutorials
