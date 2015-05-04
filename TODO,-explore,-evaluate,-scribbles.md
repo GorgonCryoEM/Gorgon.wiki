@@ -29,3 +29,9 @@
 * [ ] http://mirkokiefer.com/blog/2013/03/cmake-by-example/
 * [ ] http://www.cs.swarthmore.edu/~adanner/tips/cmake.php
 * [ ] https://www.google.com/search?q=cmake+tutorial+tips+guides&biw=1276&bih=676&cad=cbv&sei=vM1DVbWHNoHnsQWckICADQ#q=cmake+tutorials
+
+# OpenGL
+* [ ] http://www.labri.fr/perso/nrougier/teaching/opengl/#introduction
+* [ ] https://www3.ntu.edu.sg/home/ehchua/programming/opengl/References_OpenGL.html
+* [ ] http://glprogramming.com/red/
+* [ ] http://www.geeks3d.com/geexlab/code_samples.php
