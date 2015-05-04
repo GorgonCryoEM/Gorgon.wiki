@@ -1,14 +1,14 @@
 # GitHub
-1. https://help.github.com/articles/ignoring-files/
-1. https://github.com/blog/967-github-secrets
-1. https://help.github.com/articles/github-flavored-markdown/
-1. https://help.github.com/articles/writing-on-github/
-1. https://guides.github.com/features/mastering-markdown/
-1. https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments :+1:
-1. https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1:
-1. http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This maybe a good start** :+1: 
-  * https://github.com/github/hub#commands
-1. https://guides.github.com/features/issues/ Good one! :wow:
+* [ ] https://help.github.com/articles/ignoring-files/
+* [ ] https://github.com/blog/967-github-secrets
+* [ ] https://help.github.com/articles/github-flavored-markdown/
+* [ ] https://help.github.com/articles/writing-on-github/
+* [ ] https://guides.github.com/features/mastering-markdown/
+* [ ] https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments :+1:
+* [ ] https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1:
+* [ ] http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This maybe a good start** :+1: 
+    * [ ] https://github.com/github/hub#commands
+* [ ] https://guides.github.com/features/issues/ Good one! :wow:
 
 # Git
 ## Subtree
