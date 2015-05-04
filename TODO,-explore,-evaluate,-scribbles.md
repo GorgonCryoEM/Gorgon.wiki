@@ -25,11 +25,42 @@
 * [ ] https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ , good ref for `split`
 * [ ] https://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/ , list of refs
 
-# CMake
+# [CMake](http://www.cmake.org/Wiki/CMake)
+
+* [ ] [Really Cool CMake Features](http://www.cmake.org/Wiki/Really_Cool_CMake_Features)
+
+## Evaluation list
 * [ ] http://mirkokiefer.com/blog/2013/03/cmake-by-example/
 * [ ] http://www.cs.swarthmore.edu/~adanner/tips/cmake.php
 * [ ] https://www.google.com/search?q=cmake+tutorial+tips+guides&biw=1276&bih=676&cad=cbv&sei=vM1DVbWHNoHnsQWckICADQ#q=cmake+tutorials
+
+* [ ] http://rachid.koucha.free.fr/tech_corner/cmake_manual.html
 * [ ] http://ilcsoft.desy.de/portal/e279/e346/infoboxContent560/CMake_Tutorial.pdf
+* [ ] https://github.com/TheErk/CMake-tutorial (:warning: may be duplicate)
+
+* [ ] [graphviz](http://www.cmake.org/Wiki/CMake:For_CMake_Hackers)
+
+## [CMake Wiki](http://www.cmake.org/Wiki/CMake)
+* [ ] http://www.cmake.org/Wiki/VSConfigSpecificSettings
+* [ ] http://www.cmake.org/Wiki/CMake_HowToDoPlatformChecks
+* [ ] http://www.cmake.org/Wiki/CMake/Tutorials
+* [ ] http://www.cmake.org/Wiki/CMake:How_To_Find_Libraries
+* [ ] http://www.cmake.org/Wiki/BuildingWinDLL
+* [ ] http://www.cmake.org/Wiki/CMake:GNU_style_example
+
+### CTest
+* [ ] http://www.cmake.org/Wiki/CMake_Testing_With_CTest
+* [ ] http://www.cmake.org/Wiki/CMake_Scripting_Of_CTest
+* [ ] http://www.cmake.org/Wiki/CMake_Generating_Testing_Files
+* [ ] http://www.cmake.org/Wiki/CTest:Buildserver
+* [ ] http://www.cmake.org/Wiki/CTest:Nightly,_Experimental,_Continuous
+
+### CPack
+* [ ] http://www.cmake.org/Wiki/CMake:Packaging_With_CPack
+* [ ] http://www.cmake.org/Wiki/CMake:CPackConfiguration
+* [ ] http://www.cmake.org/Wiki/CMake:CPackPackageGenerators
+* [ ] http://www.cmake.org/Wiki/CMake:CPackWin32NewbiesChecklist
+* [ ] http://www.cmake.org/Wiki/CMake:Component_Install_With_CPack
 
 # OpenGL
 * [ ] http://www.labri.fr/perso/nrougier/teaching/opengl/#introduction
