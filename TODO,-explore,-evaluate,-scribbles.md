@@ -48,6 +48,8 @@
 * [ ] http://web.archive.org/web/20101030232141/http://cabledogs.org/abinader/2009/12/07/how-cmake-simplifies-the-build-process-part-1-basic-build-system/
 * [ ] http://web.archive.org/web/20101030232202/http://cabledogs.org/abinader/2009/12/09/how-cmake-simplifies-the-build-process-part-2-advanced-build-system/
 
+* [ ] http://stackoverflow.com/a/16203192 (:cool:)
+      - OpenGL vs GL
 
 * [ ] [graphviz](http://www.cmake.org/Wiki/CMake:For_CMake_Hackers)
 
