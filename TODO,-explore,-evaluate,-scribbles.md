@@ -36,8 +36,14 @@
 
 * [ ] http://rachid.koucha.free.fr/tech_corner/cmake_manual.html
 * [ ] http://ilcsoft.desy.de/portal/e279/e346/infoboxContent560/CMake_Tutorial.pdf
-* [ ] https://github.com/TheErk/CMake-tutorial (:warning: may be duplicate)
-* [ ] http://www.elpauer.org/stuff/learning_cmake.pdf (Platform includes, cinfig.in, generate documentation, own find_package)
+* [ ] https://github.com/TheErk/CMake-tutorial
+      - ExternalProject Add (download/checkout source)
+      - 
+* [ ] http://www.elpauer.org/stuff/learning_cmake.pdf
+      - Platform includes
+      - config.in
+      - generate documentation
+      - own find_package
 
 * [ ] [graphviz](http://www.cmake.org/Wiki/CMake:For_CMake_Hackers)
 
