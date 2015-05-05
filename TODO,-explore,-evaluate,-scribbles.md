@@ -38,7 +38,7 @@
 * [ ] http://ilcsoft.desy.de/portal/e279/e346/infoboxContent560/CMake_Tutorial.pdf
 * [ ] https://github.com/TheErk/CMake-tutorial
       - ExternalProject Add (download/checkout source)
-      - 
+      - CMake scripting
 * [ ] http://www.elpauer.org/stuff/learning_cmake.pdf
       - Platform includes
       - config.in
