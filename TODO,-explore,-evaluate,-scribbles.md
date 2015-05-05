@@ -45,6 +45,10 @@
       - generate documentation
       - own find_package
 
+* [ ] http://web.archive.org/web/20101030232141/http://cabledogs.org/abinader/2009/12/07/how-cmake-simplifies-the-build-process-part-1-basic-build-system/
+* [ ] http://web.archive.org/web/20101030232202/http://cabledogs.org/abinader/2009/12/09/how-cmake-simplifies-the-build-process-part-2-advanced-build-system/
+
+
 * [ ] [graphviz](http://www.cmake.org/Wiki/CMake:For_CMake_Hackers)
 
 ## [CMake Wiki](http://www.cmake.org/Wiki/CMake)
@@ -74,3 +78,4 @@
 * [ ] https://www3.ntu.edu.sg/home/ehchua/programming/opengl/References_OpenGL.html
 * [ ] http://glprogramming.com/red/
 * [ ] http://www.geeks3d.com/geexlab/code_samples.php
+* [ ] http://www.twodee.org/blog/?p=6340
