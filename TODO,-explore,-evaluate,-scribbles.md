@@ -6,7 +6,7 @@
 * [ ] https://guides.github.com/features/mastering-markdown/
 * [ ] https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments :+1:
 * [ ] https://help.github.com/articles/relative-links-in-readmes/ :cool: :+1:
-* [ ] http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This maybe a good start** :+1: 
+* [ ] http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This may be a good start** :+1: 
     * [ ] https://github.com/github/hub#commands
 * [ ] https://guides.github.com/features/issues/ Good one! :wow:
 
