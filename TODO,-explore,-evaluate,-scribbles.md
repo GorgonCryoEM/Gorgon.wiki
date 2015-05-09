@@ -60,6 +60,7 @@
 * [ ] http://www.cmake.org/Wiki/CMake:How_To_Find_Libraries
 * [ ] http://www.cmake.org/Wiki/BuildingWinDLL
 * [ ] http://www.cmake.org/Wiki/CMake:GNU_style_example
+* [ ] http://www.kitware.com/media/html/BuildingExternalProjectsWithCMake2.8.html, this one rocks or what! :+1: :+1: :+1:
 
 ### CTest
 * [ ] http://www.cmake.org/Wiki/CMake_Testing_With_CTest
