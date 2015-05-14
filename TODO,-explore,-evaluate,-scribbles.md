@@ -9,6 +9,7 @@
 * [ ] http://owenou.com/2012/01/13/ten-things-you-didnt-know-git-and-github-could-do.html **This may be a good start** :+1: 
     * [ ] https://github.com/github/hub#commands
 * [ ] https://guides.github.com/features/issues/ Good one! :wow:
+* [ ] https://help.github.com/articles/using-pull-requests/ Clone vs. fork, fork & pull, shared repository model
 
 # Git
 ## Subtree
