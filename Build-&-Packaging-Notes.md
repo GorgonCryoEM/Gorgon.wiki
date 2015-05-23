@@ -7,7 +7,7 @@
 ## 64-bit
 
 # Mac
-Used MacPorts python
+:warning: Used MacPorts python :warning: 
 ## 10.10
 ```sh
 python _buildExecutableDarwin.py py2app
