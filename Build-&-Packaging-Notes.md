@@ -1,8 +1,13 @@
 # Windows
 ## 32-bit
+* [ ] Excluded OpenGL when using pye2xe
+* [ ] Copied from python site-settings the whole folder into site-settings (?) or upper level (?)
+* [ ] added platform check related code into gorgon.pyw
+
 ## 64-bit
 
 # Mac
+Used MacPorts python
 ## 10.10
 ```sh
 python _buildExecutableDarwin.py py2app
@@ -12,5 +17,6 @@ mv libpyGORGON.dylib libpyGORGON.so
 ## 10.7
 
 # Linux
+Used python2.6 on CentOS, python2.7 library (?) was missing
 ## 32-bit
 ## 64-bit
