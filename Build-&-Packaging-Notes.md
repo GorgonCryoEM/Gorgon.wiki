@@ -1,8 +1,8 @@
 # Windows
 ## 32-bit
-* [ ] Excluded OpenGL when using pye2xe
-* [ ] Copied from python site-settings the whole folder into site-settings (?) or upper level (?)
-* [ ] added platform check related code into gorgon.pyw
+1. Excluded OpenGL when using pye2xe
+1. Copied from python site-settings the whole folder into site-settings (?) or upper level (?)
+1. added platform check related code into gorgon.pyw
 
 ## 64-bit
 
