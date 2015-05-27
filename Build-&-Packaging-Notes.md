@@ -3,6 +3,9 @@
 1. Excluded OpenGL when using pye2xe
 1. Copied from python site-settings the whole folder into site-settings (?) or upper level (?)
 1. added platform check related code into gorgon.pyw
+```
+Error	1	error LNK1104: cannot open file 'libboost_serialization-vc110-mt-1_57.lib'	C:\Gorgon\build-VS\LINK	pyGORGON
+```
 
 ## 64-bit
 
