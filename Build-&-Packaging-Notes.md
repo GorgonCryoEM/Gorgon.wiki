@@ -1,4 +1,4 @@
-**TODO**: Update procedure by following [issue 43](../../issues/43)
+**TODO**: Document build & packaging procedure by following [issue 43](../../issues/43)
 ---
 
 # Windows
