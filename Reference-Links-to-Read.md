@@ -13,6 +13,7 @@
 1. Closing issues
     - https://help.github.com/articles/closing-issues-via-commit-messages/
     - https://github.com/blog/1506-closing-issues-via-pull-requests
+    - https://github.com/blog/1439-closing-issues-across-repositories
 
 # Git
 ## Subtree
