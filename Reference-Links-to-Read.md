@@ -10,7 +10,9 @@
     * https://github.com/github/hub#commands
 1. https://guides.github.com/features/issues/ Good one! :wow:
 1. https://help.github.com/articles/using-pull-requests/ Clone vs. fork, fork & pull, shared repository model
-1. https://help.github.com/articles/closing-issues-via-commit-messages/
+1. Closing issues
+    - https://help.github.com/articles/closing-issues-via-commit-messages/
+    - https://github.com/blog/1506-closing-issues-via-pull-requests
 
 # Git
 ## Subtree
