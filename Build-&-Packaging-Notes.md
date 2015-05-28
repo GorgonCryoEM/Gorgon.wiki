@@ -1,3 +1,6 @@
+**TODO**: Update procedure by following [issue 43](../../issues/43)
+---
+
 # Windows
 ## 32-bit
 1. Excluded OpenGL when using pye2xe
