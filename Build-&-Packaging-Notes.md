@@ -14,6 +14,17 @@ Error	1	error LNK1104: cannot open file 'libboost_serialization-vc110-mt-1_57.li
 
 # Mac
 :warning: Used MacPorts python :warning: 
+
+### References to evaluate:
+ - [ ] http://www.reddit.com/r/Python/comments/26fw6y/building_a_cmake_c_application_with_python/
+ - [ ] http://stackoverflow.com/questions/18360245/python-c-compiling-shared-library-with-cmake-and-installing-with-distutils
+ - [ ] http://stackoverflow.com/questions/2444701/distribute-pre-compiled-python-extension-module-with-distutils
+ - [ ] https://docs.python.org/2/distutils/setupscript.html#installing-package-data
+ - [ ] https://docs.python.org/2/distutils/sourcedist.html#specifying-the-files-to-distribute
+ - [ ] http://bloerg.net/2012/11/10/cmake-and-distutils.html
+ - [ ] https://docs.python.org/2/extending/building.html#building
+
+
 ### Dependencies
 1. PyQt4: SIP is taken care of as dependency of PyQt4
 
