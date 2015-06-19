@@ -14,6 +14,9 @@ Error	1	error LNK1104: cannot open file 'libboost_serialization-vc110-mt-1_57.li
 
 # Mac
 :warning: Used MacPorts python :warning: 
+### Dependencies
+1. PyQt4: SIP is taken care of as dependency of PyQt4
+
 ## 10.10
 ```sh
 python _buildExecutableDarwin.py py2app
