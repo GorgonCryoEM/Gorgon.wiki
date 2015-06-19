@@ -23,7 +23,7 @@ python _buildExecutableDarwin.py py2app
 cd dist/gorgon.app/Contents/Resources/lib/python2.7/lib-dynload/
 mv libpyGORGON.dylib libpyGORGON.so
 ```
-## 10.9
+## 10.8
 ```sh
 ln -s /Users/tunaydurmaz/Files/eclipse_workspace/workspace_work/build-Gorgon/lib/x64/libpyGORGON.dylib
 mv libpyGORGON.dylib libpyGORGON.so
