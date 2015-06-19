@@ -24,6 +24,7 @@ cd dist/gorgon.app/Contents/Resources/lib/python2.7/lib-dynload/
 mv libpyGORGON.dylib libpyGORGON.so
 ```
 ## 10.9
+```sh
 ln -s /Users/tunaydurmaz/Files/eclipse_workspace/workspace_work/build-Gorgon/lib/x64/libpyGORGON.dylib
 mv libpyGORGON.dylib libpyGORGON.so
 ln -s /Users/tunaydurmaz/Files/eclipse_workspace/workspace_work/gitGorgonGithub/ExternalLibraries/boost/lib/libboost_python.dylib
