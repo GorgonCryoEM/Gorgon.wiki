@@ -15,7 +15,7 @@ Error	1	error LNK1104: cannot open file 'libboost_serialization-vc110-mt-1_57.li
 # Mac [issue 15](../issues/#15)
 :warning: Used MacPorts python :warning: 
 
-### References to evaluate:
+### References to evaluate for packaging:
  - [ ] http://www.reddit.com/r/Python/comments/26fw6y/building_a_cmake_c_application_with_python/
  - [ ] http://stackoverflow.com/questions/18360245/python-c-compiling-shared-library-with-cmake-and-installing-with-distutils
  - [ ] http://stackoverflow.com/questions/2444701/distribute-pre-compiled-python-extension-module-with-distutils
