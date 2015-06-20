@@ -15,6 +15,3 @@ Error	1	error LNK1104: cannot open file 'libboost_serialization-vc110-mt-1_57.li
 # Mac [issue 15](../issues/#15)
 
 # Linux [issue 16](../issues/#16)
-Used python2.6 on CentOS, python2.7 library (?) was missing
-## 32-bit
-## 64-bit
