@@ -17,8 +17,8 @@
 1. **install:**   make install       : target= install into python, libboost goes where?
 1. **package:**   make package
 
-# Windows [issue 3](../issues/#3)
+# Windows [issue 3](../issues/3)
 
-# Mac [issue 15](../issues/#15)
+# Mac [issue 15](../issues/15)
 
-# Linux [issue 16](../issues/#16)
+# Linux [issue 16](../issues/16)
