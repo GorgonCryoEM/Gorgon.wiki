@@ -14,7 +14,7 @@
 # Stages
 1. **configure:** make rebuild_cache
 1. **build:**     make               : target= libpyGORGON
-1. **install:**   make install       : target= install into python
+1. **install:**   make install       : target= install into python, libboost goes where?
 1. **package:**   make package
 
 # Windows [issue 3](../issues/#3)
