@@ -12,10 +12,10 @@
 1. PyOpenGL
 
 # Stages
-configure: make rebuild_cache
-build: make: target= libpyGORGON
-install: make install: target= install into python
-package: make package
+1. **configure:** make rebuild_cache
+1. **build:**     make               : target= libpyGORGON
+1. **install:**   make install       : target= install into python
+1. **package:**   make package
 
 # Windows [issue 3](../issues/#3)
 
