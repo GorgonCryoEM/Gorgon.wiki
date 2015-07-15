@@ -18,6 +18,8 @@ http://wiki.openchemistry.org/Development
     - https://github.com/blog/1439-closing-issues-across-repositories
 
 # Git
+1. http://www.gitguys.com/topics/merging-with-a-gui/
+
 ## Subtree
 :warning: WIP, need to organize
 
