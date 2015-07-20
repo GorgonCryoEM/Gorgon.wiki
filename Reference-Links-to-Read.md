@@ -41,6 +41,7 @@ http://wiki.openchemistry.org/Development
 ## Non-CMake-Wiki
 1. http://mirkokiefer.com/blog/2013/03/cmake-by-example/
 1. http://www.cs.swarthmore.edu/~adanner/tips/cmake.php (GLUT, OpenGL examples)
+1. http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/ (Building OpenGL/GLUT Programs)
 1. https://www.google.com/search?q=cmake+tutorial+tips+guides&biw=1276&bih=676&cad=cbv&sei=vM1DVbWHNoHnsQWckICADQ#q=cmake+tutorials
 1. http://rachid.koucha.free.fr/tech_corner/cmake_manual.html
 1. http://ilcsoft.desy.de/portal/e279/e346/infoboxContent560/CMake_Tutorial.pdf
