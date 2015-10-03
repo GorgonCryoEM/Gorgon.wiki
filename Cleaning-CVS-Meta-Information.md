@@ -3,6 +3,11 @@
 ```sh
 find . -type f | xargs grep "CVS Meta Information" > cvs_meta_info.list
 ```
+or
+
+```sh
+find . -path ./.git -prune -o -type f | xargs grep "CVS Meta Information" > cvs_meta_info.list
+```
 
 1. This lists the files that need to be cleaned.
 1. Then, remove grepped text to leave only the file names
