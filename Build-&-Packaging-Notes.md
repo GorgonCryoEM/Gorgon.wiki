@@ -11,8 +11,8 @@
 | FFTW3         |   |   |   | 
 | QT4 w/ SDK    |   |   |   | 
 | PyQT4 and SIP |   |   |   | 
-| PyOpenGL      |   |   |   |
-| PyInstaller   |   |   |   |  
+| PyOpenGL      | pip | pip | pip |
+| PyInstaller   | pip | pip | pip |  
 
 # Stages
 1. **configure:** make rebuild_cache
