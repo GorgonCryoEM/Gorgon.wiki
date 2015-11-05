@@ -6,7 +6,7 @@
 | c++/g++/clang++/XCode/Visual Studio  |   |   |   | 
 | CMake         |   |   |   | 
 | Git           |   |   |   | 
-| Python 2.7    |   |   |   | 
+| Python 2.7    | https://www.python.org/downloads/  | https://www.python.org/downloads/  | https://www.python.org/downloads/  | 
 | Boost         |   |   |   | 
 | FFTW3         |   |   |   | 
 | QT4 w/ SDK    |   |   |   | 
