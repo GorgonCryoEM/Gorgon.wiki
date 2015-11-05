@@ -4,8 +4,8 @@
 |         | Mac  | Windows | Linux |
 |:--------|:----:|:-------:|:-----:|
 |** c++/g++/clang++/XCode/Visual Studio  **|   |   |   | 
-|** CMake         **|   |   |   | 
-|** Git           **|   |   |   | 
+|** CMake         **|   |   | package manager  | 
+|** Git           **|   |   | package manager  | 
 |** Python 2.7    **| https://www.python.org/downloads/  | https://www.python.org/downloads/  | package manager | 
 |** Boost         **|   |   | package manager | 
 |** FFTW3         **|   |   | package manager  | 
