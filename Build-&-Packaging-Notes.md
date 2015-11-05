@@ -2,16 +2,17 @@
 ---
 # Dependencies
 |         | Mac  | Windows | Linux |
-|:--------------|:--:|:--:|:---:|
+|:--------|:----:|:-------:|:-----:|
 | c++/g++/clang++/XCode/Visual Studio  |   |   |   | 
-| CMake  |   |   |   | 
-| Git  |   |   |   | 
-| Python 2.7  |   |   |   | 
-| Boost  |   |   |   | 
-| FFTW3  |   |   |   | 
-| QT4 w/ SDK  |   |   |   | 
-| PyQT4 and SIP  |   |   |   | 
-| PyOpenGL  |   |   |   | 
+| CMake         |   |   |   | 
+| Git           |   |   |   | 
+| Python 2.7    |   |   |   | 
+| Boost         |   |   |   | 
+| FFTW3         |   |   |   | 
+| QT4 w/ SDK    |   |   |   | 
+| PyQT4 and SIP |   |   |   | 
+| PyOpenGL      |   |   |   |
+| PyInstaller   |   |   |   |  
 
 # Stages
 1. **configure:** make rebuild_cache
