@@ -7,7 +7,7 @@
 1. Boost
 1. FFTW3
 1. QT4 w/ SDK (?)
-1. PyQT4 and SIP (?)
+1. PyQT4 and SIP (?) [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
 1. CMake 3
 1. PyOpenGL
 
