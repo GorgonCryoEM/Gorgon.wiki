@@ -11,6 +11,11 @@
 1. CMake 3
 1. PyOpenGL
 
+## Python
+pip
+PyOpenGL
+PyInstaller
+
 # Stages
 1. **configure:** make rebuild_cache
 1. **build:**     make               : target= libpyGORGON
