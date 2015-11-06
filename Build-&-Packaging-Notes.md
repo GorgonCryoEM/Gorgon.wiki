@@ -13,11 +13,11 @@
 1. PyOpenGL
 
 ## Python
-1. [pip](https://bootstrap.pypa.io/get-pip.py)
-1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller)
-1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/)
-1. PyOpenGL
-1. PyInstaller (and maybe PyOpenGL-accelerate)
+1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
+1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
+1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
+1. PyOpenGL (and maybe PyOpenGL-accelerate)
+1. PyInstaller (**recommended**)
 
 # Stages
 1. **configure:** make rebuild_cache
