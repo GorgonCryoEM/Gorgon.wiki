@@ -12,9 +12,9 @@
 1. PyOpenGL
 
 ## Python
-pip
-PyOpenGL
-PyInstaller
+1. pip
+1. PyOpenGL
+1. PyInstaller
 
 # Stages
 1. **configure:** make rebuild_cache
