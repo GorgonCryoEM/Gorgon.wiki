@@ -3,12 +3,12 @@
 # Dependencies
 1. c++/g++/clang++/XCode/Visual Studio
 1. git/gitk/git-gui
-1. Python 2.7
-1. Boost
-1. FFTW3
-1. QT4 w/ SDK (?)
+1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
+1. Boost [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/)
+1. FFTW3 [Windows](http://www.fftw.org/install/windows.html)
+1. QT4 w/ SDK (?) [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
 1. PyQT4 and SIP (?) [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
-1. CMake 3
+1. CMake 3 [All](https://cmake.org/download/)
 1. PyOpenGL
 
 ## Python
