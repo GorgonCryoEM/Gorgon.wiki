@@ -12,7 +12,7 @@
 1. PyOpenGL
 
 ## Python
-1. pip
+1. [pip](https://bootstrap.pypa.io/get-pip.py)
 1. PyOpenGL
 1. PyInstaller
 
