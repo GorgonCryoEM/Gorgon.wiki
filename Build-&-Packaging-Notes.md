@@ -4,7 +4,7 @@
 1. c++/g++/clang++/XCode/Visual Studio
 1. git/gitk/git-gui
 1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
-1. Boost [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/)
+1. Boost [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) (only python and for Win static serialization are needed)
 1. FFTW3 [Windows](http://www.fftw.org/install/windows.html)
 1. GLUT [Windows](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or [the link on that page](https://developer.nvidia.com/cg-toolkit-download)
 1. QT4 w/ SDK (?) [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
