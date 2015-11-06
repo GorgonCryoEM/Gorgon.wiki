@@ -13,6 +13,7 @@
 
 ## Python
 1. [pip](https://bootstrap.pypa.io/get-pip.py)
+1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller)
 1. PyOpenGL
 1. PyInstaller
 
