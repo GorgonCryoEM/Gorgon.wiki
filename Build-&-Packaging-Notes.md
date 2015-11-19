@@ -29,7 +29,7 @@
 1. **package:**   make package
 
 # Instructions
-``cmake-gui <source directory>`` or ``cmake <source directory>``
+``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
 
 ``cmake --build <build directory> --config Release --target <trgt>``
 
