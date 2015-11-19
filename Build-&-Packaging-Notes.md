@@ -39,6 +39,16 @@
 1. **Gorgon:** install step
 1. **Package:** package step
 
+## CMake and Make equivalents
+| Make | CMake |
+|------|-------|
+| make rebuild_cache| cmake \<source directory or existing build directory\> |
+| make              | cmake --build <build directory> --config Release |
+| make Gorgon       | cmake --build <build directory> --config Release --target Gorgon |
+| make Package      | cmake --build <build directory> --config Release --target Package |
+| make install      | ??? |
+| make help         | ------ |
+
 
 # Windows [issue 3](../issues/3)
 
