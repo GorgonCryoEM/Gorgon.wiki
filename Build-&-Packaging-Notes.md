@@ -29,13 +29,15 @@
 1. **package:**   make package
 
 # Instructions
-``cmake-gui <source directory>``
-``cmake <source directory>``
+``cmake-gui <source directory>`` or ``cmake <source directory>``
+
 ``cmake --build <build directory> --config Release --target <trgt>``
-trgt:
-pyGORGON: build step
-Gorgon: install step
-Package: package step
+
+**trgt:**
+
+1. **pyGORGON:** build step
+1. **Gorgon:** install step
+1. **Package:** package step
 
 
 # Windows [issue 3](../issues/3)
