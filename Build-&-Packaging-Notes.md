@@ -17,7 +17,10 @@
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
 1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
 1. PyOpenGL (and maybe PyOpenGL-accelerate)
-1. PyInstaller (**recommended**)
+1. For packaging (**recommended**)
+  1. py2app (Mac)
+  1. py2exe (Windows)
+  1. PyInstaller (Linux)
 
 # Stages
 1. **configure:** make rebuild_cache
