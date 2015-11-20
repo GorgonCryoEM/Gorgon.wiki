@@ -26,9 +26,9 @@
 
 # Stages
 1. **configure:** make rebuild_cache
-1. **build:**     make               : target= libpyGORGON
+1. **build:**     make               : target= pyGORGON
 1. **install:**   make install       : target= install into python, libboost goes where?
-1. **package:**   make package
+1. **package:**   make Package
 
 # Instructions
 ``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
@@ -42,11 +42,11 @@
 1. **Package:** package step
 
 ## CMake and Make equivalents
-| Make | CMake |
-|------|-------|
-| make rebuild_cache| cmake \<source directory or existing build directory\> |
-| make              | cmake --build <build directory> --config Release |
-| make Gorgon       | cmake --build <build directory> --config Release --target Gorgon |
-| make Package      | cmake --build <build directory> --config Release --target Package |
-| make install      | ??? |
-| make help         | ------ |
+| Make | CMake | Product |
+|------|-------|-------|
+| `make rebuild_cache` | cmake \<source directory or existing build directory\> | native tool files (Makefile, Visual Studio *.sln, ... ) |
+| `make`              | `cmake --build <build directory> --config Release` | `pyGORGON` library |
+| `make Gorgon`       | `cmake --build <build directory> --config Release --target Gorgon` | folder `run` where Gorgon can be run from command-line |
+| `make Package`      | `cmake --build <build directory> --config Release --target Package` | folder `dist` where Gorgon is packaged and ready for distribution |
+| `make install`      | ??? | ------ |
+| `make help`         | ------ | ------ |
