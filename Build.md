@@ -44,7 +44,7 @@
 ## CMake and Make equivalents
 | Make | CMake | Product |
 |------|-------|-------|
-| `make rebuild_cache` | cmake \<source directory or existing build directory\> | native tool files (Makefile, Visual Studio *.sln, ... ) |
+| `make rebuild_cache` | `cmake \<source directory or existing build directory\>` | native tool files (Makefile, Visual Studio *.sln, ... ) |
 | `make`              | `cmake --build <build directory> --config Release` | `pyGORGON` library |
 | `make Gorgon`       | `cmake --build <build directory> --config Release --target Gorgon` | folder `run` where Gorgon can be run from command-line |
 | `make Package`      | `cmake --build <build directory> --config Release --target Package` | folder `dist` where Gorgon is packaged and ready for distribution |
