@@ -1,5 +1,3 @@
-**TODO**: Document build & packaging procedure by following [issue 43](../issues/43)
----
 # Dependencies
 1. c++/g++/clang++/XCode/Visual Studio
 1. git/gitk/git-gui
