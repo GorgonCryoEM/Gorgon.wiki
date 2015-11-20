@@ -48,10 +48,3 @@
 | make Package      | cmake --build <build directory> --config Release --target Package |
 | make install      | ??? |
 | make help         | ------ |
-
-
-# Windows [issue 3](../issues/3)
-
-# Mac [issue 15](../issues/15)
-
-# Linux [issue 16](../issues/16)
