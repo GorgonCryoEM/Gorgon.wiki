@@ -1,3 +1,3 @@
-[[Getting Started]]
-[[Development]]
-[[Build]]
+* [[Getting Started]]
+* [[Development]]
+* [[Build]]
