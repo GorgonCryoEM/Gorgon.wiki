@@ -34,3 +34,5 @@ git checkout -b topic-branch develop
 git push origin topic-branch
 ```
 Then, [make a pull request](https://github.com/GorgonCryoEM/Gorgon/pull/new/topic-branch) and make sure to choose ``develop`` as the base branch.
+
+https://github.com/GorgonCryoEM/Gorgon/compare/develop...topic-branch?expand=1
