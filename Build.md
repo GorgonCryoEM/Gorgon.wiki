@@ -24,12 +24,6 @@
   1. py2exe (Windows)
   1. PyInstaller (Linux)
 
-# Stages
-1. **configure:** make rebuild_cache
-1. **build:**     make               : target= pyGORGON
-1. **install:**   make install       : target= install into python, libboost goes where?
-1. **package:**   make Package
-
 # Instructions
 ``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
 
