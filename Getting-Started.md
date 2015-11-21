@@ -1,12 +1,14 @@
+[![Gorgon](http://gorgon.wustl.edu/images/banner.png)](http://gorgon.wustl.edu/)
+
 :warning: **Under Construction**
 
 ---
 
-# Download
+## Download
 
-https://github.com/GorgonCryoEM/Gorgon/releases
+[GitHub](https://github.com/GorgonCryoEM/Gorgon/releases)
 
-http://gorgon.wustl.edu/pages/download.php
+[Washington University in St. Louis](http://gorgon.wustl.edu/pages/download.php)
 
 # Documentation
 
