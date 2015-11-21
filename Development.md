@@ -36,5 +36,6 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     ```
     git push origin topic-branch
     ```
-
-Then, [make a pull request](https://github.com/GorgonCryoEM/Gorgon/pulls) and make sure to choose ``develop`` as the base branch and your ``topic-branch`` as the compare branch.
+1. [Make a pull request](https://github.com/GorgonCryoEM/Gorgon/pulls)
+  * Choose ``develop`` as the **base** branch.
+  * Choose your ``topic-branch`` as the **compare** branch.
