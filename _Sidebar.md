@@ -1,4 +1,5 @@
 * [[Getting Started]]
 * [[Development]]
-* [[Build]]
+  * [[Code]]
+  * [[Build]]
 * [[FAQ]]
