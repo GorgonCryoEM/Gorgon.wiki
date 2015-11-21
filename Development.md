@@ -7,7 +7,7 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
 
 1. GitHub account setup
   * Get a GitHub account.
-  * Upload your SSH public key to your GitHub account (**recommended**). More details [here](https://help.github.com/articles/which-remote-url-should-i-use/) and [here](https://help.github.com/articles/why-is-git-always-asking-for-my-password/).
+  * Upload your SSH public key to your GitHub account. More details [here](https://help.github.com/articles/which-remote-url-should-i-use/) and [here](https://help.github.com/articles/why-is-git-always-asking-for-my-password/).
 1. Get the code
   1. Clone
     * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **or**
