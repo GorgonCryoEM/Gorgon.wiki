@@ -4,14 +4,13 @@
 
 # Getting Started
 Gorgon project is maintained under version control, [Git](https://git-scm.com/), and is hosted on [GitHub](https://github.com/GorgonCryoEM/Gorgon). In order to contribute to Gorgon development or to be added as a team member or outside collaborator, you will need a [GitHub](https://github.com/) account.
-Upload your SSH public key to your GitHub account.
 
-# Cloning
-``git clone --recursive https://github.com/GorgonCryoEM/Gorgon.git``
-
-or
-
-``git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git``
+1. GitHub account setup
+  * Get a GitHub account.
+  * Upload your SSH public key to your GitHub account (**recommended**). [More details](https://help.github.com/articles/which-remote-url-should-i-use/).
+1. Get the code
+  * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **OR**
+  * Via **https:** `git clone --recursive https://github.com/GorgonCryoEM/Gorgon.git`
 
 # Updating
 ```
