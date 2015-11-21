@@ -1,2 +1,2 @@
 [![Gorgon](http://gorgon.wustl.edu/images/banner.png)](http://gorgon.wustl.edu/)
-# Welcome to the Gorgon wiki!
+# Welcome to the Gorgon Wiki!
