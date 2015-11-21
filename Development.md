@@ -21,13 +21,15 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     ```
 1. Setup branches
   * Checkout and track branch `develop`.
-```
+
+    ```
     git checkout -t origin/develop
-```
+    ```
   * Always branch off `develop`.
-```
+
+    ```
     git checkout -b topic-branch develop
-```
+    ```
 
 # Uploading
 ```
