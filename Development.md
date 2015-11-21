@@ -13,18 +13,20 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **OR**
     * Via **https:** `git clone --recursive https://github.com/GorgonCryoEM/Gorgon.git`
   1. Update
-```
-      git fetch
-      git pull
-      git submodule update --init
-```
 
-# Checking out
-Branch off ``develop``.
+    ```
+    git fetch
+    git pull
+    git submodule update --init
+    ```
+1. Setup branches
+  * Checkout and track branch `develop`.
 ```
-???
-git branch -t develop
-git checkout -b topic-branch develop
+    git checkout -t origin/develop
+```
+  * Always branch off `develop`.
+```
+    git checkout -b topic-branch develop
 ```
 
 # Uploading
