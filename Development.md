@@ -40,3 +40,11 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
   * Choose ``develop`` as the **base** branch.
   * Choose your ``topic-branch`` as the **compare** branch.
 1. [More help...](https://help.github.com/categories/managing-remotes/)
+
+---
+
+Some resources on [GitHub](https://help.github.com/):
+* [Bootcamp](https://help.github.com/categories/bootcamp)
+* [Setup](https://help.github.com/categories/setup)
+* [Using Git](https://help.github.com/categories/using-git)
+* [Managing email preferences](https://help.github.com/categories/managing-email-preferences)
