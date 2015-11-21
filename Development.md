@@ -7,7 +7,7 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
 
 1. GitHub account setup
   * Get a GitHub account.
-  * Upload your SSH public key to your GitHub account (**recommended**). [More details](https://help.github.com/articles/which-remote-url-should-i-use/).
+  * Upload your SSH public key to your GitHub account (**recommended**). More details [here](https://help.github.com/articles/which-remote-url-should-i-use/) and [here](https://help.github.com/articles/why-is-git-always-asking-for-my-password/).
 1. Get the code
   1. Clone
     * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **or**
@@ -30,10 +30,11 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     ```
     git checkout -b topic-branch develop
     ```
+1. Do some work :clock1030: :factory: , let your inspirations out :performing_arts: :clock1: :dizzy_face: :sleepy: 
+1. Share with the world
 
-# Uploading
-```
-???
-git push origin topic-branch
-```
+    ```
+    git push origin topic-branch
+    ```
+
 Then, [make a pull request](https://github.com/GorgonCryoEM/Gorgon/pulls) and make sure to choose ``develop`` as the base branch and your ``topic-branch`` as the compare branch.
