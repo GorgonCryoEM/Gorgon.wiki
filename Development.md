@@ -30,7 +30,7 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     ```
     git checkout -b topic-branch develop
     ```
-1. Do some work :clock1030: :factory: , let your inspirations out :performing_arts: :clock1: :dizzy_face: :sleepy: 
+1. Do some work :clock1030: ..... :factory:, .... let your inspirations out ...... :performing_arts: ...... :clock11: ..... :dizzy_face: ...... :clock1: ...... :sleepy:.
 1. Share with the world
 
     ```
