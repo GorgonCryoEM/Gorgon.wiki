@@ -9,14 +9,14 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
   * Get a GitHub account.
   * Upload your SSH public key to your GitHub account (**recommended**). [More details](https://help.github.com/articles/which-remote-url-should-i-use/).
 1. Get the code
-  * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **OR**
-  * Via **https:** `git clone --recursive https://github.com/GorgonCryoEM/Gorgon.git`
-
-# Updating
+  1. Clone
+    * Via **ssh:** `git clone --recursive git@github.com:GorgonCryoEM/Gorgon.git` **OR**
+    * Via **https:** `git clone --recursive https://github.com/GorgonCryoEM/Gorgon.git`
+  1. Update
 ```
-git fetch
-git pull
-git submodule update --init
+      git fetch
+      git pull
+      git submodule update --init
 ```
 
 # Checking out
