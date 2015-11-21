@@ -31,7 +31,7 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     git checkout -b topic-branch develop
     ```
 1. Do some work :clock1030: ..... :factory:, .... let your inspirations out ...... :performing_arts: ...... :clock11: ..... :dizzy_face: ...... :clock1: ...... :sleepy:.
-1. Share with the world
+1. Share with the world, [more details](https://help.github.com/articles/pushing-to-a-remote/).
 
     ```
     git push origin topic-branch
@@ -39,3 +39,4 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
 1. [Make a pull request](https://github.com/GorgonCryoEM/Gorgon/pulls)
   * Choose ``develop`` as the **base** branch.
   * Choose your ``topic-branch`` as the **compare** branch.
+1. [More help...](https://help.github.com/categories/managing-remotes/)
