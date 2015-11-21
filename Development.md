@@ -25,7 +25,7 @@ Gorgon project is maintained under version control, [Git](https://git-scm.com/),
     ```
     git checkout -t origin/develop
     ```
-  * Always branch off `develop`. Use an appropriate name for `topic-branch`
+  * Always branch off `develop`. Use an appropriate name for `topic-branch`.
 
     ```
     git checkout -b topic-branch develop
