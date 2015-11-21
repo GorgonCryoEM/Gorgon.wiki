@@ -2,7 +2,7 @@
 
 ---
 
-# Downloading Binaries
+# Download
 
 https://github.com/GorgonCryoEM/Gorgon/releases
 
