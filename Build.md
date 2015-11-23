@@ -29,13 +29,17 @@ Using package managers such as **[MacPorts](https://www.macports.org/install.php
 
 # Run (Python) Dependencies
 
+See [this guide, Installing Packages](http://python-packaging-user-guide.readthedocs.org/en/latest/installing/), for installing packages/modules in Python.
+
 1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/).
 1. **PyQT4/SIP:** Use a package manager or go [here](https://www.riverbankcomputing.com/software/pyqt/download).
-1. PyOpenGL (and maybe PyOpenGL-accelerate)
-1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
-1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
-1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
-1. For packaging (**recommended**)
+1. **pip: ** pip is not required to run Gorgon, but is used to install PyOpenGL. Get it [here](https://bootstrap.pypa.io/get-pip.py). (**recommended**)
+1. **PyOpenGL:** `pip install pyopengl`. 
+
+    Rest of the items are optional, but recommended. Follow the links or read more [here, Installing Packages](http://python-packaging-user-guide.readthedocs.org/en/latest/installing/).
+1. [**pyenv**](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
+1. [**virtualenv**](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
+1. Required for packaging and distribution (**recommended**)
   1. py2app (Mac)
   1. py2exe (Windows)
   1. PyInstaller (Linux)
