@@ -15,6 +15,7 @@ Following is the list of requirements and step-by-step instructions. Note that, 
   * gcc-g++
   * clang++
   * ...
+1. **CMake 3:** Use a package manager or go [here](https://cmake.org/download/). Make sure the version is at least **3.0**.
 
 # Build (C++) Dependencies
 Using package managers such as **[MacPorts](https://www.macports.org/install.php)/[Homebrew](http://brew.sh/)/[Fink](http://www.finkproject.org/)** (Mac), **yum** (Fedora, CentOS, Scientific Linux), **apt-get** (Ubuntu, Debian) is recommended.
@@ -25,13 +26,14 @@ Using package managers such as **[MacPorts](https://www.macports.org/install.php
 1. **GLUT:** GLUT comes installed with the system on Mac. For Linux, use package managers to install freeglut or go to [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/). For Windows [here](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or [the NVIDIA link on that page](https://developer.nvidia.com/cg-toolkit-download), or [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/).
 1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/).
 1. **PyQT4/SIP:** Use a package manager or go [here](https://www.riverbankcomputing.com/software/pyqt/download).
-1. **CMake 3:** Use a package manager or go [here](https://cmake.org/download/). Make sure the version is at least **3.0**.
 
 # Run (Python) Dependencies
+
+
+1. PyOpenGL (and maybe PyOpenGL-accelerate)
 1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
 1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
-1. PyOpenGL (and maybe PyOpenGL-accelerate)
 1. For packaging (**recommended**)
   1. py2app (Mac)
   1. py2exe (Windows)
