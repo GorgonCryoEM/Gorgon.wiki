@@ -74,23 +74,22 @@ Targets are the way to tell tools which step to do. The detailed instructions us
 
 ## Build
 
-* **CMake:** `cmake <source directory>`
-* **Make:** 
-* **Visual Studio:** 
+* **CMake:** `cmake <source directory>` or `cmake --build <build directory> --config Release --target pyGORGON`
+* **Make:** `make`
+* **Visual Studio:** Right-click 'pyGORGON' and click 'Build'
 
 ## Install
 
-``cmake --build <build directory> --config Release --target <trgt>``
+* **CMake:** `cmake --build <build directory> --config Release --target Gorgon`
+* **Make:** `make Gorgon`
+* **Visual Studio:** Right-click 'Gorgon' and click 'Build'
 
-* **CMake:** `cmake <source directory>`
-* **Make:** 
-* **Visual Studio:** 
+## Package
 
-**trgt:**
+* **CMake:** `cmake --build <build directory> --config Release --target Package`
+* **Make:** `make Gorgon`
+* **Visual Studio:** Right-click 'Package' and click 'Build'
 
-1. **pyGORGON:** build step
-1. **Gorgon:** install step
-1. **Package:** package step
 
 ## CMake and Make equivalents
 | Make | CMake | Product |
