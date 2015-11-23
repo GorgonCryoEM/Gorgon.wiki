@@ -62,10 +62,29 @@ run `cmake <source directory>` or repeat `Configure` and `Generate` steps on the
 
 An alternative is to run `ccmake <source directory>`, which will run CMake in a terminal instead of starting a Gui window.
 
+A successful configuration step will produce _**targets**_ that perform _**build**_, _**install**_ and _**package**_ steps. Here are the target names for Gorgon.
+
+| Step | Target |
+|------|--------|
+| build | pyGORGON |
+| install | Gorgon |
+| package | Package |
+
+Targets are the way to tell tools which step to do. The detailed instructions using CMake, Make and Visual Studio are listed below. 
+
 ## Build
+
+* **CMake:** `cmake <source directory>`
+* **Make:** 
+* **Visual Studio:** 
+
 ## Install
 
 ``cmake --build <build directory> --config Release --target <trgt>``
+
+* **CMake:** `cmake <source directory>`
+* **Make:** 
+* **Visual Studio:** 
 
 **trgt:**
 
