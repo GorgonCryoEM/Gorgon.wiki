@@ -2,6 +2,8 @@
 
 ---
 
+Gorgon code is written in Python and C++. There are required software packages that both, Python and C++, portions of the code depend on. C++ dependencies need to be installed before compilation of the C++ part. Due to Python's dynamic nature, Python dependencies are not needed until Gorgon is started by the user. Assuming all the dependencies are installed, C++ code is compiled into a shared library and, if necessary, renamed, so it can be imported as a Python module. Beyond the trivial renaming, the real work of making C++ and Python play nicely, is done by Boost's Python library, [Boost.Python](http://www.boost.org/doc/libs/1_59_0/libs/python/doc/index.html).
+
 # Dependencies
 1. c++/g++/clang++/XCode/Visual Studio
 1. git/gitk/git-gui
