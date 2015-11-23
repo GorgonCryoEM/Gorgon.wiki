@@ -17,14 +17,13 @@ Following is the list of requirements and step-by-step instructions. Note that, 
   * ...
 
 # Build (C++) Dependencies
-1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
-1. Boost [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) (only python and for Win static serialization are needed)
-1. FFTW3 [Windows](http://www.fftw.org/install/windows.html)
-1. GLUT [Windows](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or the link on that page (https://developer.nvidia.com/cg-toolkit-download) or http://www.transmissionzero.co.uk/software/freeglut-devel/
-1. QT4 w/ SDK (?) [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
-1. PyQT4 and SIP (?) [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
-1. CMake 3 [All](https://cmake.org/download/)
-1. PyOpenGL
+1. **Python 2.7** [Windows](https://www.python.org/downloads/release/python-2710/)
+1. **Boost** [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) (only python and for Win static serialization are needed)
+1. **FFTW3** [Windows](http://www.fftw.org/install/windows.html)
+1. **GLUT** [Windows](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or the link on that page (https://developer.nvidia.com/cg-toolkit-download) or http://www.transmissionzero.co.uk/software/freeglut-devel/
+1. **QT4** [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
+1. **PyQT4** [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
+1. **CMake 3** [All](https://cmake.org/download/)
 
 # Run (Python) Dependencies
 1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
