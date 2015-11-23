@@ -7,7 +7,7 @@ Gorgon code is written in [Python](https://www.python.org/) and [C++](https://is
 Following is the list of requirements and step-by-step instructions. Note that, the specific packages listed are not necessarily the full and complete list, but they, probably, have been used successfully.
 
 # Tools (Software) Required
-1. [Git](https://git-scm.com/downloads)
+1. [**Git**](https://git-scm.com/downloads)
   * [Gui](https://git-scm.com/downloads/guis): Git comes with [gitk](https://git-scm.com/docs/gitk) and [git-gui](https://git-scm.com/docs/git-gui), but you may, still, have to install them separately. (**recommended**)
 1. Compiler: c++/g++/clang++/XCode/Visual Studio
 
