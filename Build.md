@@ -4,7 +4,7 @@
 
 Gorgon code is written in Python and C++. There are required software packages that both, Python and C++, portions of the code depend on. C++ dependencies need to be installed before compilation of the C++ part. Due to Python's dynamic nature, Python dependencies are not needed until Gorgon is started by the user. Assuming all the dependencies are installed, C++ code is compiled into a shared library and, if necessary, renamed, so it can be imported as a Python module. Beyond the trivial renaming, the real work of making C++ and Python play nicely, is done by Boost's Python library, [Boost.Python](http://www.boost.org/doc/libs/1_59_0/libs/python/doc/index.html).
 
-# Dependencies
+# Build (C++) Dependencies
 1. c++/g++/clang++/XCode/Visual Studio
 1. git/gitk/git-gui
 1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
@@ -16,7 +16,7 @@ Gorgon code is written in Python and C++. There are required software packages t
 1. CMake 3 [All](https://cmake.org/download/)
 1. PyOpenGL
 
-## Python
+# Run (Python) Dependencies
 1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
 1. [virtualenv](docs.python-guide.org/en/latest/dev/virtualenvs/) (**recommended**)
@@ -27,6 +27,9 @@ Gorgon code is written in Python and C++. There are required software packages t
   1. PyInstaller (Linux)
 
 # Instructions
+## Configure
+## Build
+## Install
 ``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
 
 ``cmake --build <build directory> --config Release --target <trgt>``
