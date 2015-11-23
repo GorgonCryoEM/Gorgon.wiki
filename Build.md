@@ -45,7 +45,7 @@ See [this guide, Installing Packages](http://python-packaging-user-guide.readthe
   1. PyInstaller (Linux)
 
 # Instructions
-All the steps necessary to setup the development environment for Gorgon are handled by [CMake](https://cmake.org/). CMake generates configuration files for the native build tools and supports various tools, Unix Makefiles, Visual Studio solutions, Eclipse projects, CodeBlocks. More details [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).
+All the steps necessary to setup the development environment for Gorgon are handled by [CMake](https://cmake.org/). CMake generates configuration files for the native build tools and supports various tools, Unix Makefiles, Visual Studio solutions, Eclipse projects... More details [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html). After this configuration step, it is possible to build and run Gorgon using the native tools and IDEs or use CMake command-line commands.
 
 ## Configure
 
