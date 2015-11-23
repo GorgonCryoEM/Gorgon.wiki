@@ -9,7 +9,12 @@ Following is the list of requirements and step-by-step instructions. Note that, 
 # Tools (Software) Required
 1. [**Git**](https://git-scm.com/downloads)
   * [Gui](https://git-scm.com/downloads/guis): Git comes with [gitk](https://git-scm.com/docs/gitk) and [git-gui](https://git-scm.com/docs/git-gui), but you may, still, have to install them separately. (**recommended**)
-1. **Compiler**: XCode (Mac), Visual Studio (Windows), gcc-g++, clang++
+1. **Compiler**
+  * XCode (Mac)
+  * Visual Studio (Windows)
+  * gcc-g++
+  * clang++
+  * ...
 
 # Build (C++) Dependencies
 1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
