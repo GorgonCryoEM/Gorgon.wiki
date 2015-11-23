@@ -101,6 +101,8 @@ python <path-to-run-directory>/gorgon.pyw
 * **Make:** `make Gorgon`
 * **Visual Studio:** Right-click 'Package' and click 'Build'
 
+This step packages Gorgon into a stand-alone directory named `dist` under the build-tree. Packaged Gorgon can be run from command-line as a regular executable or by double-clicking the executable.
+
 
 ## CMake and Make equivalents
 | Make | CMake | Product |
