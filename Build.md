@@ -23,7 +23,7 @@ Using package managers such as **[MacPorts](https://www.macports.org/install.php
 1. **Boost:** [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) or [boost.org](http://www.boost.org/users/download/).
 1. **FFTW3F:** [Windows](http://www.fftw.org/install/windows.html) or [fftw.org](http://www.fftw.org/download.html).
 1. **GLUT:** GLUT comes installed with the system on Mac. For Linux, use package managers to install freeglut or go to [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/). For Windows [here](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or [the NVIDIA link on that page](https://developer.nvidia.com/cg-toolkit-download), or [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/).
-1. **QT4** [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
+1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/)
 1. **PyQT4** [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
 1. **CMake 3** [All](https://cmake.org/download/)
 
