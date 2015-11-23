@@ -22,7 +22,7 @@ Using package managers such as **[MacPorts](https://www.macports.org/install.php
 1. **Python 2.7:** Python mostly comes installed with the system. If not, you can download it for [Windows](https://www.python.org/downloads/release/python-2710/) or for alternative installations go [here](https://www.python.org/downloads/).
 1. **Boost:** [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) or [boost.org](http://www.boost.org/users/download/).
 1. **FFTW3:** [Windows](http://www.fftw.org/install/windows.html) or [fftw.org](http://www.fftw.org/download.html).
-1. **GLUT** [Windows](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or the link on that page (https://developer.nvidia.com/cg-toolkit-download) or http://www.transmissionzero.co.uk/software/freeglut-devel/
+1. **GLUT:** GLUT comes installed with the system on Mac. For Windows [here](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or [the NVIDIA link on that page](https://developer.nvidia.com/cg-toolkit-download), or [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/).
 1. **QT4** [Windows](http://download.qt.io/archive/qt/4.8/4.8.6/)
 1. **PyQT4** [Windows](https://www.riverbankcomputing.com/software/pyqt/download)
 1. **CMake 3** [All](https://cmake.org/download/)
