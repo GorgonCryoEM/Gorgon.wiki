@@ -111,5 +111,4 @@ This step packages Gorgon into a stand-alone directory named `dist` under the bu
 | `make`              | `cmake --build <build directory> --config Release` | `pyGORGON` library |
 | `make Gorgon`       | `cmake --build <build directory> --config Release --target Gorgon` | folder `run` where Gorgon can be run from command-line |
 | `make Package`      | `cmake --build <build directory> --config Release --target Package` | folder `dist` where Gorgon is packaged and ready for distribution |
-| `make install`      | ??? | ------ |
-| `make help`         | ------ | ------ |
+| `make help`         | ------ | prints available targets |
