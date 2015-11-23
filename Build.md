@@ -17,7 +17,7 @@ Following is the list of requirements and step-by-step instructions. Note that, 
   * ...
 
 # Build (C++) Dependencies
-1. **Python 2.7** [Windows](https://www.python.org/downloads/release/python-2710/)
+1. **Python 2.7:** Python mostly comes installed with the system. If not, you can download it for [Windows](https://www.python.org/downloads/release/python-2710/) or for alternative installations go [here](https://www.python.org/downloads/).
 1. **Boost** [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) (only python and for Win static serialization are needed)
 1. **FFTW3** [Windows](http://www.fftw.org/install/windows.html)
 1. **GLUT** [Windows](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or the link on that page (https://developer.nvidia.com/cg-toolkit-download) or http://www.transmissionzero.co.uk/software/freeglut-devel/
