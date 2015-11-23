@@ -33,7 +33,7 @@ See [this guide, Installing Packages](http://python-packaging-user-guide.readthe
 
 1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/).
 1. **PyQT4/SIP:** Use a package manager or go [here](https://www.riverbankcomputing.com/software/pyqt/download).
-1. **pip: ** pip is not required to run Gorgon, but is used to install PyOpenGL. Get it [here](https://bootstrap.pypa.io/get-pip.py). (**recommended**)
+1. **pip:** pip is not required to run Gorgon, but is used to install PyOpenGL. Get it [here](https://bootstrap.pypa.io/get-pip.py). (**recommended**)
 1. **PyOpenGL:** `pip install pyopengl`. 
 
     Rest of the items are optional, but recommended. Follow the links or read more [here, Installing Packages](http://python-packaging-user-guide.readthedocs.org/en/latest/installing/).
@@ -45,10 +45,14 @@ See [this guide, Installing Packages](http://python-packaging-user-guide.readthe
   1. PyInstaller (Linux)
 
 # Instructions
+All the steps necessary to setup the development environment for Gorgon are handled by [CMake](https://cmake.org/). CMake generates configuration files for the native build tools and supports various tools, Unix Makefiles, Visual Studio solutions, Eclipse projects, CodeBlocks. More details [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).
+
 ## Configure
+
+``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
+
 ## Build
 ## Install
-``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
 
 ``cmake --build <build directory> --config Release --target <trgt>``
 
