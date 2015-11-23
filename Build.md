@@ -6,7 +6,10 @@ Gorgon code is written in [Python](https://www.python.org/) and [C++](https://is
 
 Following is the list of requirements and step-by-step instructions. Note that, the specific packages listed are not necessarily the full and complete list, but they, probably, have been used successfully.
 
+Using package managers such as **[MacPorts](https://www.macports.org/install.php)/[Homebrew](http://brew.sh/)/[Fink](http://www.finkproject.org/)** (Mac), **yum** (Fedora, CentOS, Scientific Linux), **apt-get** (Ubuntu, Debian) is recommended.
+
 # Tools (Software) Required
+
 1. [**Git**](https://git-scm.com/downloads)
   * [Gui](https://git-scm.com/downloads/guis): Git comes with [gitk](https://git-scm.com/docs/gitk) and [git-gui](https://git-scm.com/docs/git-gui), but you may, still, have to install them separately. (**recommended**)
 1. **Compiler**
@@ -18,18 +21,16 @@ Following is the list of requirements and step-by-step instructions. Note that, 
 1. **CMake 3:** Use a package manager or go [here](https://cmake.org/download/). Make sure the version is at least **3.0**.
 
 # Build (C++) Dependencies
-Using package managers such as **[MacPorts](https://www.macports.org/install.php)/[Homebrew](http://brew.sh/)/[Fink](http://www.finkproject.org/)** (Mac), **yum** (Fedora, CentOS, Scientific Linux), **apt-get** (Ubuntu, Debian) is recommended.
 
 1. **Python 2.7:** Python mostly comes installed with the system. If not, you can download it for [Windows](https://www.python.org/downloads/release/python-2710/) or for alternative installations go [here](https://www.python.org/downloads/).
 1. **Boost:** [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) or [boost.org](http://www.boost.org/users/download/).
 1. **FFTW3F:** [Windows](http://www.fftw.org/install/windows.html) or [fftw.org](http://www.fftw.org/download.html).
 1. **GLUT:** GLUT comes installed with the system on Mac. For Linux, use package managers to install freeglut or go to [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/). For Windows [here](http://web.eecs.umich.edu/~sugih/courses/eecs487/glut-howto/#win) or [the NVIDIA link on that page](https://developer.nvidia.com/cg-toolkit-download), or [FreeGLUT](http://www.transmissionzero.co.uk/software/freeglut-devel/).
-1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/).
-1. **PyQT4/SIP:** Use a package manager or go [here](https://www.riverbankcomputing.com/software/pyqt/download).
 
 # Run (Python) Dependencies
 
-
+1. **QT4:** Use a package manager or go [here](http://download.qt.io/archive/qt/4.8/4.8.6/).
+1. **PyQT4/SIP:** Use a package manager or go [here](https://www.riverbankcomputing.com/software/pyqt/download).
 1. PyOpenGL (and maybe PyOpenGL-accelerate)
 1. [pip](https://bootstrap.pypa.io/get-pip.py) (**recommended**)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial#pyenvSuiteInstaller) (**recommended**)
