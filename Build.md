@@ -18,7 +18,7 @@ Using package managers such as **[MacPorts](https://www.macports.org/install.php
   * gcc-g++
   * clang++
   * ...
-1. **CMake 3:** Use a package manager or go [here](https://cmake.org/download/). Make sure the version is at least **3.0**.
+1. **CMake v3:** Use a package manager or go [here](https://cmake.org/download/). Make sure the version is at least **3.0**.
 
 # Build (C++) Dependencies
 
