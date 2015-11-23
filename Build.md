@@ -49,7 +49,18 @@ All the steps necessary to setup the development environment for Gorgon are hand
 
 ## Configure
 
-``cmake-gui <source directory>`` or ``cmake <source directory>`` or ``ccmake <source directory>``
+CMake recommends 'out-of-source' builds where the build-tree is outside the source directory as opposed to 'in-source builds where build is performed within the source directory.
+
+In the build-tree, run
+
+```cmake-gui <source directory>```
+
+This will bring up a CMake window. Press `Configure` and select the generator you would like to use. If all the dependencies are found successfully, press `Generate`. If any dependencies are missing or not found by CMake, it will complain and tell you what's missing. In that case, you will have to point CMake to where include directories and library files are located. After, resolving all `NOTFOUND` complaints and configuring other settings if desired repeat `Configure` and `Generate` steps.
+
+After the initial configuration, if any CMake related options/settings are modified, it should be enough to simply
+run `cmake <source directory>` or repeat `Configure` and `Generate` steps on the Gui window.
+
+An alternative is to run `ccmake <source directory>`, which will run CMake in a terminal instead of starting a Gui window.
 
 ## Build
 ## Install
