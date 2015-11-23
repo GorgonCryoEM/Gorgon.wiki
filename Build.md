@@ -78,11 +78,22 @@ Targets are the way to tell tools which step to do. The detailed instructions us
 * **Make:** `make`
 * **Visual Studio:** Right-click 'pyGORGON' and click 'Build'
 
+This step compiles Gorgon C++ code and places the libraries in `lib/x32` or `lib/x64` under the build-tree.
+
 ## Install
 
 * **CMake:** `cmake --build <build directory> --config Release --target Gorgon`
 * **Make:** `make Gorgon`
 * **Visual Studio:** Right-click 'Gorgon' and click 'Build'
+
+This step copies Gorgon Python code, the compiled libraries and other libraries, if needed, into `run` under the build-tree. Gorgon can be run in directory `run` by running
+```
+python gorgon.pyw
+```
+or by giving python the full path pointing to `gorgon.pyw`.
+```
+python <path-to-run-directory>/gorgon.pyw
+```
 
 ## Package
 
