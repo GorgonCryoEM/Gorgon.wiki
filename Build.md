@@ -2,11 +2,13 @@
 
 ---
 
-Gorgon code is written in [Python](https://www.python.org/) and [C++](https://isocpp.org/get-started). There are required software packages that both, Python and C++, portions of the code depend on. C++ dependencies need to be installed before compilation of the C++ part. Due to Python's dynamic nature, Python dependencies are not needed until Gorgon is started by the user. Assuming all the dependencies are installed, C++ code is compiled into a shared library and, if necessary, renamed, so it can be imported as a Python module. Beyond the trivial renaming, the real work of making C++ and Python play nicely, is done by [Boost's](http://www.boost.org/) Python library, [Boost.Python](http://www.boost.org/doc/libs/1_59_0/libs/python/doc/index.html).
+Gorgon code is written in [Python](https://www.python.org/) and [C++](https://isocpp.org/get-started). There are required software packages that both, Python and C++, portions of the code depend on. C++ dependencies need to be installed before compilation of the C++ part. Due to Python's dynamic nature, Python dependencies are not needed until Gorgon is started by the user. Assuming all the dependencies are installed, C++ code is compiled into a shared library and, if necessary, renamed, so it can be imported as a Python module. Beyond the trivial renaming, the real work of making C++ and Python play nicely, is done by [Boost's](http://www.boost.org/) Python library, [Boost.Python](http://www.boost.org/doc/libs/1_59_0/libs/python/doc/index.html). And, finally, ..... actually, before anything else, the tools such as compiler and version control software are required.
 
-# Build (C++) Dependencies
+# Tool Software Required
 1. Compiler: c++/g++/clang++/XCode/Visual Studio
 1. Git: git/gitk/git-gui
+
+# Build (C++) Dependencies
 1. Python 2.7 [Windows](https://www.python.org/downloads/release/python-2710/)
 1. Boost [Windows](http://sourceforge.net/projects/boost/files/boost-binaries/) (only python and for Win static serialization are needed)
 1. FFTW3 [Windows](http://www.fftw.org/install/windows.html)
