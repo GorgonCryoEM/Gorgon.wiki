@@ -2,12 +2,16 @@ Packaging on Linux is challenging!!!
 
 # CentOS/Scientific Linux
 
-```
-sudo yum groupinstall "Development tools"
-sudo yum install git gvim 
-```
-[pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
-```
+1. 
+    ```
+    sudo yum groupinstall "Development tools"
+    sudo yum install git gvim 
+    ```
+
+1. install [patchelf](https://nixos.org/patchelf.html)
+
+1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
+    ```
 curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 pyenv global
 pyenv versions
@@ -19,12 +23,9 @@ pyenv deactivate
 pip install --upgrade pip virtualenv pyopengl pyinstaller
 
 sudo yum install PyQt4
-```
-
-install [patchelf](https://nixos.org/patchelf.html)
-
-[[post-pyinstaller.sh]]
-`sh post-pyinstaller.sh`
+    ```
+1. `make Package`
+1. `sh post-pyinstaller.sh` [[post-pyinstaller.sh]]
 
 ---
 
