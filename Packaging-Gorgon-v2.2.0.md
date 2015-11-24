@@ -1,6 +1,6 @@
 Packaging on Linux is challenging!!!
 
-# CentOS
+# CentOS/Scientific Linux
 
 ```
 sudo yum groupinstall "Development tools"
