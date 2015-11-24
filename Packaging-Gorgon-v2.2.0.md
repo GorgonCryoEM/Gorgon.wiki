@@ -35,7 +35,6 @@ sudo yum install PyQt4
 - http://stackoverflow.com/questions/18360245/python-c-compiling-shared-library-with-cmake-and-installing-with-distutils
 - https://docs.python.org/2/distutils/setupscript.html#installing-package-data
 - https://docs.python.org/2/distutils/sourcedist.html#specifying-the-files-to-distribute
-- http://bloerg.net/2012/11/10/cmake-and-distutils.html
 - https://docs.python.org/2/extending/building.html#building
 - http://stackoverflow.com/questions/2339679/what-are-the-differences-between-so-and-dylib-on-osx
    - http://web.archive.org/web/20110720003722/http://www.fortran-2000.com/ArnaudRecipes/sharedlib.html
