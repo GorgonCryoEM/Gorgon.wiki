@@ -2,20 +2,22 @@ Packaging on Linux is challenging!!!
 
 # CentOS
 
-1. `yum groupinstall "Development tools"`
-1. `yum install git gvim `
-1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
-    ```
-    curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
-    pyenv global
-    pyenv versions
-    pyenv install 2.7.10
-    pyenv global 2.7.10
-    pyenv virtualenv 2.7.10 venv
-    pyenv activate venv
-    pyenv deactivate
-    pip install --upgrade pip pyopengl pyinstaller
-    ```
+```
+yum groupinstall "Development tools"
+yum install git gvim 
+```
+[pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
+```
+curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
+pyenv global
+pyenv versions
+pyenv install 2.7.10
+pyenv global 2.7.10
+pyenv virtualenv 2.7.10 venv
+pyenv activate venv
+pyenv deactivate
+pip install --upgrade pip pyopengl pyinstaller
+```
 
 
 From another comment
