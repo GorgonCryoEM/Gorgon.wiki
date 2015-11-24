@@ -29,6 +29,10 @@ sudo yum install PyQt4
 
 ---
 
+[[Notes:-build-from-source:-Python,-PyQt4....md]]
+
+---
+
 ### Packaging
 - http://www.reddit.com/r/Python/comments/26fw6y/building_a_cmake_c_application_with_python/
   - https://bloerg.net/2012/11/10/cmake-and-distutils.html
