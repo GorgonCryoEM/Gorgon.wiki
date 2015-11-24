@@ -23,7 +23,8 @@ sudo yum install PyQt4
 
 install [patchelf](https://nixos.org/patchelf.html)
 
-sh [[post-pyinstaller.sh]]
+[[post-pyinstaller.sh]]
+`sh post-pyinstaller.sh`
 
 ---
 
