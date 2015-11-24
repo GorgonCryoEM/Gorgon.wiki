@@ -33,7 +33,6 @@ sudo yum install PyQt4
 - http://www.reddit.com/r/Python/comments/26fw6y/building_a_cmake_c_application_with_python/
   - https://bloerg.net/2012/11/10/cmake-and-distutils.html
 - http://stackoverflow.com/questions/18360245/python-c-compiling-shared-library-with-cmake-and-installing-with-distutils
-- http://stackoverflow.com/questions/2444701/distribute-pre-compiled-python-extension-module-with-distutils
 - https://docs.python.org/2/distutils/setupscript.html#installing-package-data
 - https://docs.python.org/2/distutils/sourcedist.html#specifying-the-files-to-distribute
 - http://bloerg.net/2012/11/10/cmake-and-distutils.html
