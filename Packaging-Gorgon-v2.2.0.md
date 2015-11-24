@@ -37,4 +37,3 @@ sudo yum install PyQt4
    - http://web.archive.org/web/20110720003722/http://www.fortran-2000.com/ArnaudRecipes/sharedlib.html
 - http://stackoverflow.com/a/30360028 **step7**
 - https://csl.name/post/c-functions-python/
-- http://stackoverflow.com/questions/26040185/how-to-compile-a-python-importable-library-on-osx-with-autotools **not answered**
