@@ -4,11 +4,18 @@ Packaging on Linux is challenging!!!
 
 1. `yum groupinstall "Development tools"`
 1. `yum install git gvim `
-1. `yum install zlib-devel bzip2-devel openssl-devel ncurses-devel sqlite-devel readline-devel tk-devel gdbm-devel db4-devel libpcap-devel xz-devel`
-1. ``include ld.so.conf.d/*.conf
-/usr/local/lib``
-1. install pip
-1. pip install PyOpenGL
+1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
+    ```
+    curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
+    pyenv global
+    pyenv versions
+    pyenv install 2.7.10
+    pyenv global 2.7.10
+    pyenv virtualenv 2.7.10 venv
+    pyenv activate venv
+    pyenv deactivate
+    pip install --upgrade pip pyopengl pyinstaller
+    ```
 
 
 From another comment
