@@ -29,7 +29,7 @@ sudo yum install PyQt4
 
 ---
 
-[[Notes:-build-from-source:-Python,-PyQt4....md]]
+[[Notes:-build-from-source:-Python,-PyQt4...]]
 
 ---
 
