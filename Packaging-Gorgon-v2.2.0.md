@@ -28,12 +28,10 @@ install [patchelf](https://nixos.org/patchelf.html)
 
 ---
 
-From https://github.com/GorgonCryoEM/Gorgon/issues/61
-
 ### Packaging
-    * http://s.sudre.free.fr/Stuff/PackageMaker_Howto.html
-    * https://wiki.python.org/moin/CheeseShopTutorial
-    * https://packaging.python.org/en/latest/distributing.html
+* http://s.sudre.free.fr/Stuff/PackageMaker_Howto.html
+* https://wiki.python.org/moin/CheeseShopTutorial
+* https://packaging.python.org/en/latest/distributing.html
 
 ### References to evaluate for packaging:
  - [ ] http://www.reddit.com/r/Python/comments/26fw6y/building_a_cmake_c_application_with_python/
