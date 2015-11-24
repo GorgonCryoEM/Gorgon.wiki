@@ -38,7 +38,7 @@ sip
 pyqt4
 pyopengl
 pyinstaller
-run post-pyinstaller.sh
+run [[post-pyinstaller.sh]]
 ```
 patchelf --set-rpath    '$ORIGIN'       array.so                   
 patchelf --set-rpath    '$ORIGIN'       binascii.so                
