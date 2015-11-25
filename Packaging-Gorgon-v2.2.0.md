@@ -8,7 +8,7 @@ Packaging on Linux is challenging!!!
     sudo yum install git gvim 
     ```
 
-1. install [patchelf](https://nixos.org/patchelf.html)
+1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
 
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
     ```
