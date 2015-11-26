@@ -22,6 +22,7 @@ TypeError: 'int' object is not iterable
     ```
    **Fix:** If on VirtualBox on Mac, disable **3D accelaration**.
 
+    ---
 
     This should be sufficient for development purposes. Rest is for packaging and distribution. pyenv is needed to make pyinstaller work. pyinstaller doesn't work when run through python v2.6.
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
