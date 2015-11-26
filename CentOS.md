@@ -32,9 +32,3 @@ pip install --upgrade pip virtualenv pyopengl pyinstaller
 sudo yum install PyQt4
     ```
 1. `make Package`
-
----
-
-[[Build from source: PyQt4]]
-
----
