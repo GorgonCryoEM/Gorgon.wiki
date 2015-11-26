@@ -25,7 +25,6 @@ pyenv deactivate
 pip install --upgrade pip virtualenv pyopengl pyinstaller
     ```
 
-1. `sudo yum install PyQt4`
 1. `make Package`
 
 ---
