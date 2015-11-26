@@ -50,8 +50,6 @@ pyenv virtualenv 2.7.10 venv
 pyenv activate venv
 pyenv deactivate
 pip install --upgrade pip virtualenv pyopengl pyinstaller
-
-sudo yum install PyQt4
     ```
 
 ---
