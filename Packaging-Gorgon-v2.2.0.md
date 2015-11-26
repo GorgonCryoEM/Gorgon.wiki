@@ -30,7 +30,7 @@ sudo yum install PyQt4
     ```
 1. `make Package`
 
-# Debian
+# Debian 6
 
 1. `sudo apt-get install vim-gui-common`
 1. `sudo apt-get install git gitk git-gui libboost-all-dev libfftw3-dev freeglut3-dev python-qt4`
