@@ -15,7 +15,7 @@ Packaging on Linux is challenging!!!
 curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
 pyenv global
 pyenv versions
-pyenv install 2.7.10
+CONFIGURE_OPTS=--enable-shared pyenv install 2.7.10
 pyenv global 2.7.10
 pyenv virtualenv 2.7.10 venv
 pyenv activate venv
