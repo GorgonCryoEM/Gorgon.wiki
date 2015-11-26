@@ -3,8 +3,11 @@
 1. 
     ```
     sudo yum groupinstall "Development tools"
-    sudo yum install git gvim 
+    sudo yum install gvim 
+    sudo yum install git gitk git-gui 
+libboost-all-dev libfftw3-dev freeglut3-dev python-qt4 libqt4-dev python-qt4-gl
     ```
+
 
 1. install [CMake v3](https://cmake.org/download/)
 1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
