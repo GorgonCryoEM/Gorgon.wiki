@@ -23,4 +23,6 @@ make install
   1. 
     ```
 python configure-ng.py --confirm-license -e Qt -e QtCore -e QtGui -e QtOpenGL -e QtHelp -e QtTest -e QtDesigner
+make
+make install
     ```
