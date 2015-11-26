@@ -1,7 +1,7 @@
 Packaging on Linux is challenging!!!
 
-[[Debian]]
-[[CentOS]]
+* [[Debian]]
+* [[CentOS]]
 
 
 ### Packaging
