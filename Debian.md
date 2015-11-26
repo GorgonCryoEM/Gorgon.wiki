@@ -42,8 +42,10 @@ pip install --upgrade pip virtualenv pyopengl pyinstaller
     ```
 1. PyQt4 built against Python v2.7, [[Build from source: PyQt4]]
 1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
+
 1. 
     ```
-    pyenv virtualenv 2.7.10 venv
-    pyenv activate venv
+pyenv virtualenv 2.7.10 venv
+pyenv activate venv
+make Package
     ```
