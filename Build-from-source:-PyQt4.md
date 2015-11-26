@@ -3,7 +3,7 @@
     1. ~~```./configure -confirm-license -opensource -shared -fast -largefile -largefile -no-audio-backend -no-phonon -no-phonon-backend -no-webkit -no-javascript-jit -no-script -no-scripttools -no-xvideo -no-xsync -no-xinerama``` (see ./configure -help)~~
     1. ~~gmake -j2~~
     1. ~~sudo gmake install~~
-1. build SIP
-1. build PyQt4
+1. build SIP https://www.riverbankcomputing.com/software/sip/download
+1. build PyQt4 https://www.riverbankcomputing.com/software/pyqt/download
   1. http://stackoverflow.com/a/27922827
   1. ``/usr/local/bin/python configure-ng.py --confirm-license -q /usr/bin/qmake-qt4 --assume-shared``
