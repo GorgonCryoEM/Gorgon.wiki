@@ -8,7 +8,6 @@
     ```
 
 1. install [CMake v3](https://cmake.org/download/)
-1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial), https://github.com/yyuu/pyenv/wiki/Common-build-problems
 
     `yum install zlib-devel bzip2 bzip2-devel readline-devel sqlite sqlite-devel openssl-devel`
