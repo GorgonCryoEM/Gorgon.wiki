@@ -18,9 +18,6 @@ make install
     ```
 
 1. build PyQt4 https://www.riverbankcomputing.com/software/pyqt/download
-  1. http://stackoverflow.com/a/27922827
-  1. ``/usr/local/bin/python configure-ng.py --confirm-license -q /usr/bin/qmake-qt4 --assume-shared``
-
   1. 
     ```
 python configure-ng.py --confirm-license -e Qt -e QtCore -e QtGui -e QtOpenGL -e QtHelp -e QtTest -e QtDesigner
@@ -30,7 +27,7 @@ python configure-ng.py --confirm-license -e Qt -e QtCore -e QtGui -e QtOpenGL -e
 grep PrintCurrentPage -R *
 gvim -o QtGui/sipQtGuiQAbstractPrintDialog.cpp QtGui/sipAPIQtGui.h
     ```
-    and delete lines containing `PrintCurrentPage`
+    and delete lines containing `PrintCurrentPage`, http://stackoverflow.com/a/27922827
   1. 
     ```
     make
