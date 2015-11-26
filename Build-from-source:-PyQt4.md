@@ -28,6 +28,7 @@ grep PrintCurrentPage -R *
 gvim -o QtGui/sipQtGuiQAbstractPrintDialog.cpp QtGui/sipAPIQtGui.h
     ```
     and delete lines containing `PrintCurrentPage`, http://stackoverflow.com/a/27922827
+
   1. 
     ```
     make
