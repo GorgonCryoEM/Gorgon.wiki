@@ -33,8 +33,7 @@ sudo yum install PyQt4
 # Debian 6
 
 1. `sudo apt-get install vim-gui-common`
-1. `sudo apt-get install git gitk git-gui libboost-all-dev libfftw3-dev freeglut3-dev python-qt4 libqt4-dev python-pip`
-1. `sudo pip install pyopengl`
+1. `sudo apt-get install git gitk git-gui libboost-all-dev libfftw3-dev freeglut3-dev python-qt4 libqt4-dev python-qt4-gl`
 1. install [CMake v3](https://cmake.org/download/)
 1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
