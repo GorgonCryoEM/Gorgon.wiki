@@ -35,6 +35,6 @@ sudo yum install PyQt4
 
 ---
 
-[[Build-from-source:-PyQt4]]
+[[Build from source: PyQt4]]
 
 ---
