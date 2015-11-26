@@ -11,6 +11,12 @@
     1. ~~gmake -j2~~
     1. ~~sudo gmake install~~
 1. build SIP https://www.riverbankcomputing.com/software/sip/download
+    ```
+python configure.py
+make
+make install
+    ```
+
 1. build PyQt4 https://www.riverbankcomputing.com/software/pyqt/download
   1. http://stackoverflow.com/a/27922827
   1. ``/usr/local/bin/python configure-ng.py --confirm-license -q /usr/bin/qmake-qt4 --assume-shared``
