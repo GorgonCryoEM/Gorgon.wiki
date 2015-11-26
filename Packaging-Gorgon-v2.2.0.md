@@ -1,5 +1,7 @@
 Packaging on Linux is challenging!!!
 
+**Seems like binaries from CentOS 6 and Debian 6 cover Linux distros. Scientific Linux runs Debian binary, not CentOS.**
+
 * [[Debian]]
 * [[CentOS]]
 
