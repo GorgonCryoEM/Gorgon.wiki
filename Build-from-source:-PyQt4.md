@@ -22,6 +22,7 @@ make install
     ```
 python configure-ng.py --confirm-license -e Qt -e QtCore -e QtGui -e QtOpenGL -e QtHelp -e QtTest -e QtDesigner
     ```
+
   1. 
     ```
 grep PrintCurrentPage -R *
