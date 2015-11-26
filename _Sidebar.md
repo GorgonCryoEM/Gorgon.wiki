@@ -6,4 +6,4 @@
 
 ---
 
-* [[Packaging]]
+* [[Packaging Gorgon v2.2.0]]
