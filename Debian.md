@@ -49,3 +49,6 @@ pyenv virtualenv 2.7.10 venv
 pyenv activate venv
 make Package
     ```
+
+# Ubuntu 12
+Pyinstaller seems to miss PyQt4 libraries, so the package is incomplete and it doesn't work on the packaging machine.
