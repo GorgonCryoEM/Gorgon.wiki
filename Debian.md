@@ -1,6 +1,7 @@
 # Debian 6
 
 1. `sudo apt-get install vim-gui-common`
+1. `sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev`
 1. `sudo apt-get install git gitk git-gui libboost-all-dev libfftw3-dev freeglut3-dev python-qt4 libqt4-dev python-qt4-gl`
 1. install [CMake v3](https://cmake.org/download/)
 
