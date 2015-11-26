@@ -35,6 +35,7 @@ sudo yum install PyQt4
 1. `sudo apt-get install vim-gui-common`
 1. `sudo apt-get install git gitk git-gui libboost-all-dev libfftw3-dev freeglut3-dev python-qt4 libqt4-dev python-qt4-gl`
 1. install [CMake v3](https://cmake.org/download/)
+    Rest is for packaging and distribution. pyenv is needed to make pyinstaller work. pyinstaller doesn't work when run through python v2.6.
 1. install [patchelf](https://nixos.org/patchelf.html), [download](http://nixos.org/releases/patchelf/patchelf-0.8/)
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
   * https://github.com/yyuu/pyenv/wiki/Common-build-problems
