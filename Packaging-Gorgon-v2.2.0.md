@@ -29,6 +29,26 @@ sudo yum install PyQt4
     ```
 1. `make Package`
 
+# Debian
+
+1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial)
+  * https://github.com/yyuu/pyenv/wiki/Common-build-problems
+
+    `sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev`
+    ```
+curl -L https://raw.githubusercontent.com/yyuu/pyenv-installer/master/bin/pyenv-installer | bash
+pyenv global
+pyenv versions
+CONFIGURE_OPTS=--enable-shared pyenv install 2.7.10
+pyenv global 2.7.10
+pyenv virtualenv 2.7.10 venv
+pyenv activate venv
+pyenv deactivate
+pip install --upgrade pip virtualenv pyopengl pyinstaller
+
+sudo yum install PyQt4
+    ```
+
 ---
 
 [[Notes:-build-from-source:-Python,-PyQt4...]]
