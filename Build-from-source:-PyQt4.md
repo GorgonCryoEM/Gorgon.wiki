@@ -22,11 +22,14 @@ make install
   1. ``/usr/local/bin/python configure-ng.py --confirm-license -q /usr/bin/qmake-qt4 --assume-shared``
   1. 
     ```
+grep PrintCurrentPage -R *
+gvim -o QtGui/sipQtGuiQAbstractPrintDialog.cpp QtGui/sipAPIQtGui.h
+    ```
+  1. 
+    ```
 python configure-ng.py --confirm-license -e Qt -e QtCore -e QtGui -e QtOpenGL -e QtHelp -e QtTest -e QtDesigner
     ```
-    ```
-grep PrintCurrentPage -R *
-    ```
+  1. 
     ```
     make
     make install
