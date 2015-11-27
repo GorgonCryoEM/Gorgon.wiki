@@ -8,6 +8,10 @@
     ```
 
 1. install [CMake v3](https://cmake.org/download/)
+
+    ---
+
+    This should be sufficient for development purposes. Rest is for packaging and distribution. pyenv is needed to make pyinstaller work. pyinstaller doesn't work when run through python v2.6.
 1. [pyenv](http://amaral-lab.org/resources/guides/pyenv-tutorial), https://github.com/yyuu/pyenv/wiki/Common-build-problems
 
     `yum install zlib-devel bzip2 bzip2-devel readline-devel sqlite sqlite-devel openssl-devel`
@@ -23,12 +27,11 @@ pyenv activate venv
 pyenv deactivate
 pip install --upgrade pip virtualenv pyopengl pyinstaller
     ```
+1. PyQt4 built against Python v2.7, [[Build from source: PyQt4]]
 
-1. `make Package`
-
----
-
-# ~~Installing Python from source~~ or use pyenv
-* http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
-* https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4
-* https://www.digitalocean.com/community/tutorials/common-python-tools-using-virtualenv-installing-with-pip-and-managing-packages
+1. 
+    ```
+pyenv virtualenv 2.7.10 venv
+pyenv activate venv
+make Package
+    ```

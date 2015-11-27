@@ -88,3 +88,8 @@ http://wiki.openchemistry.org/Development
 1. http://glprogramming.com/red/
 1. http://www.geeks3d.com/geexlab/code_samples.php
 1. http://www.twodee.org/blog/?p=6340
+
+# ~~Installing Python from source~~ or use pyenv
+* http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
+* https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4
+* https://www.digitalocean.com/community/tutorials/common-python-tools-using-virtualenv-installing-with-pip-and-managing-packages
