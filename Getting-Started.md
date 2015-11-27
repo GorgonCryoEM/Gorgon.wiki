@@ -6,20 +6,19 @@
 
 ## Download
 
-[GitHub](https://github.com/GorgonCryoEM/Gorgon/releases)
+[GitHub (for code and builds)](https://github.com/GorgonCryoEM/Gorgon/releases)
 
-[Washington University in St. Louis](http://gorgon.wustl.edu/pages/download.php)
+[Gorgon Website (for sample data, publications, and others)](http://gorgon.wustl.edu/pages/download.php)
 
 ## Documentation and Help
 
-[Wiki](https://github.com/GorgonCryoEM/Gorgon/wiki)
+[GitHub Wiki (for help on coding and building)](https://github.com/GorgonCryoEM/Gorgon/wiki)
 
+[Gorgon Website (for help on using the software and academic papers)](http://gorgon.wustl.edu)
 
 ## Bugs, Requests and Suggestions
 
 Submit a bug report or a feature request on [GitHub](https://github.com/GorgonCryoEM/Gorgon/issues/new).
-
-Submit a bug report or a feature request on [University of Washington in St. Louis](http://gorgon.wustl.edu/pages/contactUs.php) website.
 
 ### Contact Us
 
