@@ -1,7 +1,3 @@
-:warning: **Under Construction**
-
----
-
 # Getting Started
 Gorgon project is maintained under version control, [Git](https://git-scm.com/), and is hosted on [GitHub](https://github.com/GorgonCryoEM/Gorgon). In order to contribute to Gorgon development or to be added as a team member or outside collaborator, you will need a [GitHub](https://github.com/) account.
 
