@@ -2,7 +2,6 @@
 * [[Development]]
   * [[Code]]
   * [[Build]]
-* [[FAQ]]
 
 ---
 

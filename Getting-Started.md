@@ -14,7 +14,6 @@
 
 [Wiki](https://github.com/GorgonCryoEM/Gorgon/wiki)
 
-[FAQ](https://github.com/GorgonCryoEM/Gorgon/wiki/FAQ)
 
 ## Bugs, Requests and Suggestions
 
