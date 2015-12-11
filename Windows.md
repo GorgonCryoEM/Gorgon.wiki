@@ -1,5 +1,8 @@
 # Draft
 
+## CMake
+New CMake targets need to be changed. pyGORGON and pygorgon are treated as the same.
+
 ## x32
 When NVIDIA's glut is installed CMake finds it and everything works
 
