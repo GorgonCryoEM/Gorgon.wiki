@@ -1,4 +1,4 @@
-# Draft
+_**This page is a draft**_
 
 ## CMake
 New CMake targets need to be changed. pyGORGON and pygorgon are treated as the same.
