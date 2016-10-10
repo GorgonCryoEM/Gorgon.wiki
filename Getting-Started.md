@@ -2,9 +2,11 @@
 
 ---
 
-## Download
+## Download and Install
 
-[GitHub (for code and builds)](https://github.com/GorgonCryoEM/Gorgon/releases)
+[Install](https://github.com/GorgonCryoEM/Gorgon/wiki/Build#install)
+
+[GitHub (for code)](https://github.com/GorgonCryoEM/Gorgon/releases)
 
 [Gorgon Website (for sample data, publications, and others)](http://gorgon.wustl.edu/pages/download.php)
 
