@@ -1,5 +1,3 @@
-## Build and Install
-
 - [Download and install Anaconda](https://www.continuum.io/downloads)
 
 - In a terminal run:

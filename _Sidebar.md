@@ -1,4 +1,4 @@
 * [[Getting Started]]
 * [[Development]]
   * [[Code]]
-  * [[Build]]
+  * [[Build and Install]]

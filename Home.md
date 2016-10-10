@@ -8,4 +8,4 @@ Gorgon is an interactive molecular modeling system specifically geared towards c
 * [[Getting Started]]
 * [[Development]]
   * [[Code]]
-  * [[Build]]
+  * [[Build and Install]]
