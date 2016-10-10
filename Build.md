@@ -11,8 +11,8 @@ Gorgon is an interactive molecular modeling system specifically geared towards c
 
 - In a terminal run:
   ```
-  $ conda install gorgon -c GorgonCryoEM -c \
-  GorgonCryoEM/label/dependency -c conda-forge
+  $ conda install gorgon -c GorgonCryoEM/label/dev \
+  -c GorgonCryoEM/label/dependency -c conda-forge
   ```
 
 ## Other Downloads
