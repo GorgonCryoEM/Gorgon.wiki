@@ -2,9 +2,9 @@
 
 - In a terminal run:
   ```
-  $ conda build <path to repository> -c GorgonCryoEM/label/dev \
+  $ conda build <path to repository> \
   -c GorgonCryoEM/label/dependency -c conda-forge
   
-  $ conda install --use-local gorgon -c GorgonCryoEM/label/dev \
+  $ conda install --use-local gorgon \
   -c GorgonCryoEM/label/dependency -c conda-forge
   ```
