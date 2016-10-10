@@ -10,6 +10,10 @@
 
 [Gorgon Website (for sample data, publications, and others)](http://gorgon.wustl.edu/pages/download.php)
 
+## Other Downloads
+
+[Gorgon Website (for sample data, publications, and others)](http://gorgon.wustl.edu/pages/download.php)
+
 ## Documentation and Help
 
 [GitHub Wiki (for help on coding and building)](https://github.com/GorgonCryoEM/Gorgon/wiki)

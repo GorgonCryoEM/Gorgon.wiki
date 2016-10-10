@@ -1,5 +1,5 @@
 [![Gorgon](http://gorgon.wustl.edu/images/banner.png)](http://gorgon.wustl.edu/)
-# Gorgon Wiki!
+# Gorgon (v3.0-alpha) Wiki!
 
 [![Anaconda-Server Badge](https://anaconda.org/gorgoncryoem/gorgon/badges/installer/conda.svg)](https://anaconda.org/gorgoncryoem/repo?type=conda&label=dev)
 
