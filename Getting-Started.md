@@ -4,7 +4,7 @@
 
 ## Download and Install
 
-[Install](https://github.com/GorgonCryoEM/Gorgon/wiki/Build#install)
+[Install](https://github.com/GorgonCryoEM/Gorgon/wiki/Download-and-Install)
 
 [GitHub (for code)](https://github.com/GorgonCryoEM/Gorgon/releases)
 
