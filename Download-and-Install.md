@@ -15,3 +15,9 @@
   ```
   $ conda install gorgon
   ```
+
+- Available commands
+  ```
+  $ gorgon
+  $ gorgon-sse-hunter
+  ```
