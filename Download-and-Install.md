@@ -20,4 +20,6 @@
   ```
   $ gorgon
   $ gorgon-sse-hunter
+  $ gorgon-sse-correspondence
+  $ gorgon-gui
   ```
