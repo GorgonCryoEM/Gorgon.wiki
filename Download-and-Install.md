@@ -1,25 +1,28 @@
-- [Download and install Anaconda](https://www.continuum.io/downloads)
+1. **Download and install** [Anaconda](https://www.continuum.io/downloads) or [Miniconda](http://conda.pydata.org/miniconda.html).
 
-- In a terminal run:
-  ```
-  $ conda install gorgon -c GorgonCryoEM \
-  -c GorgonCryoEM/label/dependency -c conda-forge
-  ```
+2. **Add channels**: In a terminal,
+  1. Run:
+    ```
+    $ conda install gorgon -c GorgonCryoEM \
+    -c GorgonCryoEM/label/dependency -c conda-forge
+    ```
 
-- Or, add `GorgonCryoEM`, `GorgonCryoEM/label/dependency` and `conda-forge` to your channels once:
+  2. Or, add `GorgonCryoEM`, `GorgonCryoEM/label/dependency` and `conda-forge` to your channels once:
 
-  ```
-  $ conda config --add channels conda-forge GorgonCryoEM/label/dependency GorgonCryoEM
-  ```
-  and, then just run:
+    ```
+    $ conda config --add channels conda-forge GorgonCryoEM/label/dependency GorgonCryoEM
+    ```
+3. **Install Gorgon**: Run
   ```
   $ conda install gorgon
   ```
 
-- Available commands
+4. **Run Gorgon**: Available commands are
   ```
   $ gorgon
   $ gorgon-sse-hunter
   $ gorgon-sse-correspondence
   $ gorgon-gui
   ```
+
+5. **Command information**: Run any command with option `-h` for available options and other information.
