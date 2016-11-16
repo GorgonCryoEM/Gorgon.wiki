@@ -10,7 +10,9 @@
   2. Or, add `GorgonCryoEM`, `GorgonCryoEM/label/dependency` and `conda-forge` to your channels once:
 
     ```
-    $ conda config --add channels GorgonCryoEM GorgonCryoEM/label/dependency conda-forge
+    $ conda config --add channels GorgonCryoEM
+    $ conda config --add channels GorgonCryoEM/label/dependency
+    $ conda config --add channels conda-forge
     ```
 3. **Install Gorgon**: Run
   ```
