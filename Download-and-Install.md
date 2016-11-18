@@ -1,4 +1,6 @@
 1. **Download and install** [Anaconda](https://www.continuum.io/downloads) `(>300M)` or [Miniconda](http://conda.pydata.org/miniconda.html) `(~30-50M)`.
+  1. If Miniconda was installed, you may need this additional step:
+  `source ~/.bash_profile`
 
 2. **Add channels**: In a terminal,
     ```
